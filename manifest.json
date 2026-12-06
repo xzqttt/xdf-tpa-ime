@@ -1,0 +1,276 @@
+{
+  "name": "教师精灵输入法",
+  "version": "1.13.0",
+  "version_code": 119,
+  "macos_build": 96,
+  "ios_build": 99,
+  "harmony_version_code": 87,
+  "windows_build": 118,
+  "updated_at": "2026-12-06 20:40:46 +0800",
+  "apk": {
+    "filename": "教师精灵输入法-1.13.0.apk",
+    "asset_name": "teacher-sprite-ime-1.13.0.apk",
+    "bytes": 144923750,
+    "mib": 138.21,
+    "sha256": "66d641d70ad8ad3959767399de89530d32fad4cc31402fdd97b10101dc3f10f4",
+    "tos_url": "",
+    "tos_cdn": true,
+    "github_url": "https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.13.0/teacher-sprite-ime-1.13.0.apk",
+    "mirror_ghfast": "https://ghfast.top/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.13.0/teacher-sprite-ime-1.13.0.apk",
+    "mirror_ghproxy": "https://gh-proxy.com/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.13.0/teacher-sprite-ime-1.13.0.apk",
+    "chunks": [
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-00.bin",
+        "bytes": 15728640,
+        "sha256": "28881e0353e71d2b5a2872af1af6badcce2688e97378988575d793dcb186cdce"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-01.bin",
+        "bytes": 15728640,
+        "sha256": "9caad98a3d0da6cdf7fb27a1f9c17f4176087f6f84c7bbdb92153d8719a96d55"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-02.bin",
+        "bytes": 15728640,
+        "sha256": "094b9fd710377c7fe974493b1f3ca2b10ab6f8cd9dc218395400c850d0ed70d5"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-03.bin",
+        "bytes": 15728640,
+        "sha256": "f7f7638a3fc1b749bfb5bac713e82ff6eeb7e8be9bd6fa6f494c932d752cd758"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-04.bin",
+        "bytes": 15728640,
+        "sha256": "edd8ff19d22da7fb1b2dde634f5ea7e0987f4b38c547db1a63a3b9512027b46a"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-05.bin",
+        "bytes": 15728640,
+        "sha256": "19274a08881f189f742ca804257068a12f8dcfcd7157f6fa0bcb4c0fbb694173"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-06.bin",
+        "bytes": 15728640,
+        "sha256": "2143ae09e0183bd0c162683191c4da492cc57e7ffb0ad77be2439da903de48f8"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-07.bin",
+        "bytes": 15728640,
+        "sha256": "38e9aba5d21796fe731c080cccd1790550f12567aebbff80b9945b09b1a1324f"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-08.bin",
+        "bytes": 15728640,
+        "sha256": "f10c64f21215f8acc3d51b7d1e41ab7591c9b94f923935742e7bcc11b7354f6a"
+      },
+      {
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/part-09.bin",
+        "bytes": 3365990,
+        "sha256": "781b1d565973a3e8f7ea01de3de2c64177b3969a455d7cf546dd8e9583f43f73"
+      }
+    ]
+  },
+  "platforms": {
+    "macos": {
+      "filename": "教师精灵输入法-macOS-1.13.0.pkg",
+      "bytes": 109877104,
+      "mib": 104.79,
+      "sha256": "a4619f2c0a22e5f957cfc5aef920fdef8e30072fc3854d1da51029d665a14b39",
+      "chunks": [
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/macos-a4619f2c-part-00.bin",
+          "bytes": 15728640,
+          "sha256": "a8c0aba07e14dfe3c4f7358a6100a3df4e9705cc2707cb50646c9b4fc8fb7885"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/macos-a4619f2c-part-01.bin",
+          "bytes": 15728640,
+          "sha256": "8d908c644030003e4daf2cb3a68bb29b37b3548baf501a05e62a68ed6ba0a36f"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/macos-a4619f2c-part-02.bin",
+          "bytes": 15728640,
+          "sha256": "bd34f135093b54a40e78df6321e67c837d6322b7dffa262cda0835f39edc4348"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/macos-a4619f2c-part-03.bin",
+          "bytes": 15728640,
+          "sha256": "64bef456cba154d1746f4709aa74dbad9728ab64e8b6a0af20e8173daf56b6f4"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/macos-a4619f2c-part-04.bin",
+          "bytes": 15728640,
+          "sha256": "ca4d17c445a0b393d4a474a20895b3c939abd6a88083406bd73a30e0c175ca84"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/macos-a4619f2c-part-05.bin",
+          "bytes": 15728640,
+          "sha256": "f69167a9365f085c2c22157fabedf3568a43cb8eba8bb3a4d7f64edb354812d8"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/macos-a4619f2c-part-06.bin",
+          "bytes": 15505264,
+          "sha256": "9d5f14baa8a78af0670797b7092bcc1d493f85035f1543f137c399b134b90906"
+        }
+      ],
+      "version": "1.13.0",
+      "build": 96,
+      "build_code": 96
+    },
+    "ios": {
+      "filename": "教师精灵输入法-iOS-1.13.0.ipa",
+      "bytes": 120889444,
+      "mib": 115.29,
+      "sha256": "56d45fff0493771593530ee88202b857c59bf2f64d72eeee7cca35ad5aa40f96",
+      "chunks": [
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-00.bin",
+          "bytes": 15728640,
+          "sha256": "6e62b3c2bd9b6aa0a6ebdd24a0e7edbe5ed7a8399db534e2bf00c23801bc15f3"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-01.bin",
+          "bytes": 15728640,
+          "sha256": "0d671981dd0ce210b6455898f8bedab3a61d898c3fb4808fc376ea9d4d5e03ea"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-02.bin",
+          "bytes": 15728640,
+          "sha256": "87fac497cd98f0d62b7df356067f51136d7b18fbc47e57361dad1a4831438174"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-03.bin",
+          "bytes": 15728640,
+          "sha256": "a9e0e41a4b1977fa26296ae9e302f5917c73d8a7ef161652da3b9843dbd4faa7"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-04.bin",
+          "bytes": 15728640,
+          "sha256": "562019ae011d90401f1219a64f56aa326bd60caf76178c6dc664a7b12b71db6d"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-05.bin",
+          "bytes": 15728640,
+          "sha256": "07a5e034be16ab6d454fa0c49abbb1b599f36ae9333d5de251fcfa954eae154e"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-06.bin",
+          "bytes": 15728640,
+          "sha256": "0c7d405b585ee3517e6f5c5236bfac854f6fc60c97a06ea8180439f9700fe45b"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/ios-56d45fff-part-07.bin",
+          "bytes": 10788964,
+          "sha256": "ee708388ab464a8fd15d868e2e1137f50f20b3560894167901b5b189e3a0919c"
+        }
+      ],
+      "version": "1.13.0",
+      "build": 99,
+      "build_code": 99
+    },
+    "windows": {
+      "filename": "教师精灵输入法-Windows-Setup-1.13.0.exe",
+      "bytes": 113802704,
+      "mib": 108.53,
+      "sha256": "a2ab14a0df43d261eb2e314a807a86e695e88b87cf1f14a1f258905e0976e348",
+      "chunks": [
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-00.bin",
+          "bytes": 15728640,
+          "sha256": "109e4fa59f0838cbfd8c79afa55accb89c875c774b7c2ed2fbe31a8e3ec20447"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-01.bin",
+          "bytes": 15728640,
+          "sha256": "ea8298b6f9ee18d8eb87eaf4cb1d0d9daa5ec52b328a35cd772ab5e6fc74899e"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-02.bin",
+          "bytes": 15728640,
+          "sha256": "286068d52d7a97f5eccb3c2f9e2e0fc7c446c0faa0755d70e6f4e83303ceebab"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-03.bin",
+          "bytes": 15728640,
+          "sha256": "136b99f012e051f712af8c0364c091358432f50f700a2496ae07327dfccc3a05"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-04.bin",
+          "bytes": 15728640,
+          "sha256": "4be07dbd2085dd064223435bf6894c77f335b728cc5167a0fe0306c520047ef9"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-05.bin",
+          "bytes": 15728640,
+          "sha256": "ba23c9790f1a57cd3b09e52a94dae663d2c4838c50a48dae77883d96ffe1cf3b"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-06.bin",
+          "bytes": 15728640,
+          "sha256": "64cbaf8e43bbadcc2118fa35140744a1041cad6fa8eaf7e46700a71f5d4f0c37"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/windows-a2ab14a0-part-07.bin",
+          "bytes": 3702224,
+          "sha256": "532b51df54c82ff7fedb87bac121b3593ddb164f4b6890a3f061ddff129828ff"
+        }
+      ],
+      "version": "1.13.0",
+      "build": 118,
+      "build_code": 118,
+      "windows_build": 118
+    },
+    "harmonyos": {
+      "filename": "教师精灵输入法-HarmonyOS-1.13.0.app",
+      "bytes": 117075569,
+      "mib": 111.65,
+      "sha256": "2b48982e06046b607e1c87f48a2c50f9bd6bbd1373acd3bf9756036920909547",
+      "chunks": [
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-00.bin",
+          "bytes": 15728640,
+          "sha256": "83eb66d14ab2c5644e568ccf92cb35314a98fa7601e96207f7b31572e274fc93"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-01.bin",
+          "bytes": 15728640,
+          "sha256": "2dfb76719b10da09fb3755b9dcb6bf8ff4ca212a8c8bc1d5bc8f8e961a332a84"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-02.bin",
+          "bytes": 15728640,
+          "sha256": "b22a120ec8292077b7b36586b9d2febc6162789e70d09c5c434c34a51f124776"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-03.bin",
+          "bytes": 15728640,
+          "sha256": "b791372501bb28f64190e3c2f32adceca32b8ec7574b10ea4c5a6e9f64c0c3b3"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-04.bin",
+          "bytes": 15728640,
+          "sha256": "640877ebdc262321260023c6034c7bab1acad9ed36de00c97d3f3eba0baf9fa0"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-05.bin",
+          "bytes": 15728640,
+          "sha256": "33b28f7e2d2aaba3b7480cac18ecae60a378d21c947cc4a6c245b573b0171cba"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-06.bin",
+          "bytes": 15728640,
+          "sha256": "f342972afa241603d2e73b996f8b72486dc3e147e0396a6f51d4b12598bb993b"
+        },
+        {
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.13.0/b119/harmonyos-2b48982e-part-07.bin",
+          "bytes": 6975089,
+          "sha256": "7b0d73c1f833a758e078ba06fcf127f9e8a62558122bf607a5ce37d992ff929b"
+        }
+      ],
+      "version": "1.13.0",
+      "build": 87,
+      "build_code": 87
+    }
+  }
+}
