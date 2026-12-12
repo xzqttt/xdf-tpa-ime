@@ -1,0 +1,1167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>教师精灵输入法 · 官方下载</title>
+  <meta name="description" content="教师精灵输入法多端官方下载：支持 Android、鸿蒙、macOS、iOS 与 Windows，专为教师教研与家校沟通打造，打字流畅顺手、离线可用、本地运行守护隐私。">
+  <meta name="theme-color" id="meta-theme-color" content="#f1f5f9">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('tpa_site_theme'); } catch (e) {}
+      var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var hour = new Date().getHours();
+      var autoDark = sysDark || hour >= 20 || hour < 7;
+      var theme = (saved === 'dark' || saved === 'light') ? saved : (autoDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('meta-theme-color');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b1120' : '#f1f5f9');
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --surface-hover: #f1f5f9;
+      --tab-track: #f1f5f9;
+      --tab-active: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --blue: #2563eb;
+      --blue-dark: #1d4ed8;
+      --blue-grad-end: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --green: #059669;
+      --pill-gray-bg: #e2e8f0;
+      --line: #e2e8f0;
+      --border-soft: rgba(15, 23, 42, .08);
+      --card: var(--surface-2);
+      --media-bg: #0b1120;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+      --warn-ink: #92400e;
+      --shadow-main: 0 8px 28px rgba(15, 23, 42, .06);
+      --shadow-box: 0 6px 22px rgba(15, 23, 42, .04);
+      --shadow-tab: 0 1px 4px rgba(15, 23, 42, .10);
+      --shadow-btn: 0 6px 18px rgba(37, 99, 235, .25);
+      --shadow-btn-hover: 0 8px 22px rgba(37, 99, 235, .34);
+    }
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #162033;
+      --surface-hover: #1e293b;
+      --tab-track: #0f172a;
+      --tab-active: #1e293b;
+      --ink: #e2e8f0;
+      --muted: #94a3b8;
+      --subtle: #7c8da6;
+      --blue: #3b82f6;
+      --blue-dark: #60a5fa;
+      --blue-grad-end: #2563eb;
+      --blue-soft: rgba(59, 130, 246, .16);
+      --green: #34d399;
+      --pill-gray-bg: #1e293b;
+      --line: #233047;
+      --border-soft: rgba(148, 163, 184, .16);
+      --card: var(--surface-2);
+      --media-bg: #040406;
+      --warn-bg: rgba(245, 158, 11, .12);
+      --warn-border: rgba(245, 158, 11, .45);
+      --warn-ink: #fcd34d;
+      --shadow-main: 0 12px 34px rgba(0, 0, 0, .45);
+      --shadow-box: 0 6px 22px rgba(0, 0, 0, .28);
+      --shadow-tab: 0 1px 4px rgba(0, 0, 0, .35);
+      --shadow-btn: 0 6px 18px rgba(37, 99, 235, .28);
+      --shadow-btn-hover: 0 8px 22px rgba(59, 130, 246, .35);
+    }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-2: #162033;
+        --surface-hover: #1e293b;
+        --tab-track: #0f172a;
+        --tab-active: #1e293b;
+        --ink: #e2e8f0;
+        --muted: #94a3b8;
+        --subtle: #7c8da6;
+        --blue: #3b82f6;
+        --blue-dark: #60a5fa;
+        --blue-grad-end: #2563eb;
+        --blue-soft: rgba(59, 130, 246, .16);
+        --green: #34d399;
+        --pill-gray-bg: #1e293b;
+        --line: #233047;
+        --border-soft: rgba(148, 163, 184, .16);
+        --card: var(--surface-2);
+        --media-bg: #040406;
+        --warn-bg: rgba(245, 158, 11, .12);
+        --warn-border: rgba(245, 158, 11, .45);
+        --warn-ink: #fcd34d;
+        --shadow-main: 0 12px 34px rgba(0, 0, 0, .45);
+        --shadow-box: 0 6px 22px rgba(0, 0, 0, .28);
+        --shadow-tab: 0 1px 4px rgba(0, 0, 0, .35);
+        --shadow-btn: 0 6px 18px rgba(37, 99, 235, .28);
+        --shadow-btn-hover: 0 8px 22px rgba(59, 130, 246, .35);
+      }
+    }
+    * { box-sizing: border-box; }
+    a { color: var(--blue-dark); }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    main {
+      width: min(100%, 60rem);
+      margin: 1.25rem auto;
+      padding: clamp(1.15rem, 3.2vw, 2.1rem);
+      background: var(--surface);
+      border-top: 4px solid var(--blue);
+      border-radius: 14px;
+      box-shadow: var(--shadow-main);
+    }
+    h1, h2, h3, p, ul, ol { margin: 0; }
+    h1 { font-size: clamp(1.65rem, 4vw, 2.1rem); line-height: 1.2; letter-spacing: -.02em; }
+    h2 { font-size: 1.12rem; line-height: 1.35; margin-bottom: .65rem; }
+    .wechat-tip {
+      display: none;
+      margin-bottom: .9rem;
+      padding: .65rem .95rem;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      color: var(--warn-ink);
+      font-size: .88rem;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: .15rem .6rem;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      font-size: .78rem;
+      font-weight: 650;
+    }
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .65rem;
+      margin-bottom: .65rem;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .45rem;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    .theme-toggle {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: .32rem;
+      padding: .24rem .62rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--muted);
+      font: inherit;
+      font-size: .76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .15s, color .15s, border-color .15s;
+    }
+    .theme-toggle:hover { background: var(--surface-hover); color: var(--ink); }
+    .theme-toggle svg {
+      width: 13px;
+      height: 13px;
+      flex: 0 0 auto;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .hero-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: 1.15rem;
+      align-items: stretch;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+    }
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 999px;
+      flex: 0 0 auto;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, .18);
+    }
+    .hero-sub { margin-top: .5rem; color: var(--muted); font-size: .93rem; }
+    .dl-box {
+      margin-top: .95rem;
+      padding: 1rem .95rem .95rem;
+      background: var(--card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      box-shadow: var(--shadow-box);
+      text-align: center;
+    }
+    .os-tabs {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 3px;
+      padding: 4px;
+      margin: 0 auto .85rem;
+      max-width: 28rem;
+      background: var(--tab-track);
+      border-radius: 11px;
+    }
+    .os-tab {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: .8rem;
+      font-weight: 600;
+      height: 35px;
+      padding: 0 .15rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background .15s, color .15s, box-shadow .15s;
+    }
+    .os-tab.active {
+      background: var(--tab-active);
+      color: var(--ink);
+      box-shadow: var(--shadow-tab);
+    }
+    .os-panel { display: none; }
+    .os-panel.active { display: block; }
+    .os-meta {
+      margin-top: .55rem;
+      font-size: .78rem;
+      color: var(--subtle);
+      line-height: 1.5;
+    }
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: min(100%, 26rem);
+      height: 46px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      border: 0;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-grad-end) 100%);
+      color: #f8fafc;
+      font: inherit;
+      font-size: .96rem;
+      font-weight: 650;
+      letter-spacing: .01em;
+      white-space: nowrap;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-btn);
+      transition: transform .1s, box-shadow .15s, opacity .15s;
+    }
+    .btn-primary:hover { box-shadow: var(--shadow-btn-hover); }
+    .btn-primary:active { transform: scale(.985); }
+    .btn-primary:disabled { opacity: .65; cursor: wait; }
+    .progress-wrap { display: none; margin-top: .75rem; text-align: left; }
+    .progress-bar-bg {
+      width: 100%;
+      height: 8px;
+      background: var(--pill-gray-bg);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--blue), #06b6d4);
+      transition: width .15s linear;
+    }
+    .progress-text { margin-top: .32rem; font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+    /* 实机产品演示视频框 */
+    .demo-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: .75rem;
+      background: var(--card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      box-shadow: var(--shadow-box);
+    }
+    .demo-video-wrap {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--media-bg);
+      border: 1px solid var(--line);
+    }
+    .demo-video {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--media-bg);
+    }
+    .demo-caption {
+      margin-top: .55rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .45rem;
+      font-size: .78rem;
+      color: var(--muted);
+    }
+    .demo-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: .28rem;
+      font-weight: 650;
+      color: var(--blue-dark);
+    }
+
+    .kpi-grid {
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: .6rem;
+    }
+    .kpi {
+      padding: .72rem .55rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
+    }
+    .kpi-val {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      line-height: 1.25;
+    }
+    .kpi-label { margin-top: .18rem; font-size: .78rem; font-weight: 650; color: var(--ink); }
+    .kpi-sub { margin-top: .1rem; font-size: .72rem; color: var(--green); font-weight: 600; }
+
+    section { margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+    .lead { margin-bottom: .8rem; color: var(--muted); font-size: .87rem; }
+
+    /* 核心功能实景截图画廊 */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .85rem;
+    }
+    .shot-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform .15s, box-shadow .15s, border-color .15s;
+    }
+    .shot-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--blue);
+      box-shadow: var(--shadow-box);
+    }
+    .shot-card.wide {
+      grid-column: span 2;
+      flex-direction: row;
+      align-items: stretch;
+    }
+    .shot-media {
+      background: var(--media-bg);
+      overflow: hidden;
+      flex: 0 0 auto;
+    }
+    .shot-card.wide .shot-media {
+      width: 56%;
+    }
+    .shot-img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .shot-body {
+      padding: .75rem .9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: .28rem;
+    }
+    .shot-title {
+      font-size: .92rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .shot-desc {
+      font-size: .82rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .shot-zoom {
+      margin-top: .2rem;
+      font-size: .74rem;
+      color: var(--blue-dark);
+      font-weight: 600;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .6rem;
+    }
+    .step-card {
+      display: flex;
+      align-items: flex-start;
+      gap: .55rem;
+      padding: .68rem .78rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    .step-num {
+      flex: 0 0 22px;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      font-size: .78rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: .08rem;
+    }
+    .step-title { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); line-height: 1.3; }
+    .step-desc { display: block; margin-top: .12rem; font-size: .79rem; color: var(--muted); line-height: 1.45; }
+
+    .ver-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .45rem;
+      margin-bottom: .65rem;
+      font-size: .92rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .log-list { display: grid; gap: .45rem; }
+    .log-item {
+      padding: .6rem .85rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3.5px solid var(--blue);
+      border-radius: 6px;
+      font-size: .855rem;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .log-item strong { color: var(--ink); }
+
+    .site-footer {
+      margin-top: 1.5rem;
+      padding-top: .85rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem;
+      font-size: .78rem;
+      color: var(--subtle);
+    }
+    .portal-link {
+      font-size: .78rem;
+      color: var(--subtle);
+      text-decoration: none;
+      padding: .22rem .5rem;
+      border-radius: 6px;
+      transition: color .15s, background .15s;
+    }
+    .portal-link:hover {
+      color: var(--ink);
+      background: var(--surface-2);
+    }
+
+    /* 大图查看弹窗 */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(4, 6, 12, .84);
+      padding: 1rem;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      position: relative;
+      max-width: min(94vw, 48rem);
+      max-height: 90vh;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: .75rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .55);
+      display: flex;
+      flex-direction: column;
+      gap: .55rem;
+    }
+    .lightbox-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .lightbox-close {
+      border: 1px solid var(--line);
+      background: var(--surface-2);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: .22rem .6rem;
+      font: inherit;
+      font-size: .82rem;
+      cursor: pointer;
+    }
+    .lightbox-img {
+      display: block;
+      max-width: 100%;
+      max-height: 75vh;
+      width: auto;
+      height: auto;
+      border-radius: 8px;
+      background: var(--media-bg);
+    }
+
+    @media (max-width: 52rem) {
+      .hero-split { grid-template-columns: 1fr; }
+      .shot-card.wide { grid-column: span 1; flex-direction: column; }
+      .shot-card.wide .shot-media { width: 100%; }
+    }
+    @media (max-width: 44rem) {
+      main { margin: 0 auto; border-radius: 0; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; gap: .45rem; }
+      .step-card { padding: .58rem .72rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div id="wechat-tip" class="wechat-tip">
+      💡 微信内无法直接下载：请点击右上角「···」→「在默认浏览器中打开」，即可高速下载安装。
+    </div>
+
+    <header>
+      <div class="hero-top">
+        <div class="hero-eyebrow">
+          <span class="pill" id="ver-pill">v1.15.0</span>
+          <span>多端离线智能输入法</span>
+          <span>·</span>
+          <span id="date-pill">2026-12-08</span>
+        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深浅色主题">
+          <svg id="theme-icon" viewBox="0 0 24 24" aria-hidden="true"></svg>
+          <span id="theme-label">深浅</span>
+        </button>
+      </div>
+
+      <div class="hero-split">
+        <div>
+          <div class="brand-row">
+            <img src="media/logo.webp" alt="教师精灵输入法" class="brand-logo" width="48" height="48">
+            <div>
+              <h1>教师精灵输入法</h1>
+            </div>
+          </div>
+          <p class="hero-sub">专为教师教研与家校沟通打造的智能输入法：打字流畅顺手、读懂沟通语境、常用话术一步直达。</p>
+
+          <div class="dl-box">
+            <div class="os-tabs" role="tablist" aria-label="选择操作系统">
+              <button type="button" class="os-tab active" data-os="android" role="tab">Android</button>
+              <button type="button" class="os-tab" data-os="harmony" role="tab">鸿蒙</button>
+              <button type="button" class="os-tab" data-os="macos" role="tab">macOS</button>
+              <button type="button" class="os-tab" data-os="ios" role="tab">iOS</button>
+              <button type="button" class="os-tab" data-os="windows" role="tab">Windows</button>
+            </div>
+
+            <div class="os-panel active" id="panel-android">
+              <button type="button" class="btn-primary" id="turbo-btn">立即下载 Android 版</button>
+              <p class="os-meta"><span id="apk-ver-meta">v1.15.0</span> · <span id="apk-size">139.8</span> MB · 官方高速下载 · 支持 Android 8.0 及以上</p>
+            </div>
+
+            <div class="os-panel" id="panel-harmony">
+              <a class="btn-primary" id="harmony-btn" href="https://appgallery.huawei.com/link/invite-test-wap?taskId=c2fa06779bd0345405f6623d3f8e7c82&amp;invitationCode=6dkgwOHLMqx" target="_blank" rel="noopener noreferrer">前往华为应用市场加入公测</a>
+              <p class="os-meta"><span id="harmony-ver-meta">v1.15.0</span> · 华为应用市场官方测试通道 · 支持 HarmonyOS NEXT（鸿蒙 2.0 / 3.0 / 4.x 请使用 Android 版）</p>
+            </div>
+
+            <div class="os-panel" id="panel-macos">
+              <button type="button" class="btn-primary" id="macos-btn">下载 macOS 安装包 (.pkg)</button>
+              <p class="os-meta"><span id="macos-ver-meta">v1.15.0</span> · <span id="macos-size">108.7</span> MB · 官方高速下载 · 支持 macOS 13+（含桌面呼吸教师精灵、批量防重反馈与自动静默更新）</p>
+            </div>
+
+            <div class="os-panel" id="panel-ios">
+              <a class="btn-primary" id="ios-btn" href="https://testflight.apple.com/join/kjApRMhK" target="_blank" rel="noopener noreferrer">通过 TestFlight 安装 iOS / iPadOS 版</a>
+              <p class="os-meta"><span id="ios-ver-meta">v1.15.0</span> · Apple TestFlight 官方测试通道 · 支持 iPhone（iOS 15+）与 iPadOS 独立宽屏键盘</p>
+            </div>
+
+            <div class="os-panel" id="panel-windows">
+              <button type="button" class="btn-primary" id="windows-btn">下载 Windows 安装程序 (.exe)</button>
+              <p class="os-meta"><span id="windows-ver-meta">v1.15.0</span> · <span id="windows-size">109.7</span> MB · 官方高速下载 · 支持 Windows 10 / 11（含桌面极光悬浮球、批量反馈防错群与自动静默更新）</p>
+              <p class="os-meta">安装需管理员权限（UAC）；Windows on ARM (ARM64) 原生应用暂不支持，建议使用 x64 设备。</p>
+            </div>
+
+            <div class="progress-wrap" id="progress-wrap">
+              <div class="progress-bar-bg"><div class="progress-bar-fill" id="progress-fill"></div></div>
+              <div class="progress-text" id="progress-text">正在准备高速下载…</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="demo-stage">
+          <div class="demo-video-wrap">
+            <video class="demo-video" autoplay muted loop playsinline controls preload="metadata" poster="media/shot-sprite-ready.webp">
+              <source src="media/demo.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="demo-caption">
+            <span class="demo-tag">▶ 真机操作演示</span>
+            <span>打字 · 呼吸灯 · 建议上屏 · 话术</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-grid" aria-label="产品亮点">
+        <div class="kpi">
+          <div class="kpi-val">流畅跟手</div>
+          <div class="kpi-label">打字轻快顺滑</div>
+          <div class="kpi-sub">全键与九键都趁手</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">懂教学语境</div>
+          <div class="kpi-label">贴合教研沟通</div>
+          <div class="kpi-sub">手滑按错也能懂你</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">教师精灵</div>
+          <div class="kpi-label">理解对话进展</div>
+          <div class="kpi-sub">一键辅助高效回复</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">隐私守护</div>
+          <div class="kpi-label">核心能力本地运行</div>
+          <div class="kpi-sub">离线可用更安心</div>
+        </div>
+      </div>
+    </header>
+
+    <section aria-labelledby="showcase">
+      <h2 id="showcase">📱 核心功能实景展示</h2>
+      <p class="lead">点击任意实机截图可放大查看完整细节（均为真实键盘界面演示）。</p>
+      <div class="gallery-grid" id="gallery-grid">
+        <article class="shot-card wide" tabindex="0" role="button" data-full="media/shot-sprite-ready.webp" data-title="教师精灵 · 清晰建议卡片与一键上屏">
+          <div class="shot-media">
+            <img class="shot-img" src="media/shot-sprite-ready.webp" alt="教师精灵完成态建议卡片" loading="lazy">
+          </div>
+          <div class="shot-body">
+            <div class="shot-title">✨ 教师精灵沟通助手 · 清晰线框一步上屏</div>
+            <p class="shot-desc">理解当前对话背景与家长诉求后，直接拟定自然得体的回复，并在清晰线框内展示「点击上屏」按钮，支持随时切换「灵动版」或「博学版」。</p>
+            <span class="shot-zoom">🔍 点击查看大图</span>
+          </div>
+        </article>
+
+        <article class="shot-card" tabindex="0" role="button" data-full="media/shot-sprite-breathing.webp" data-title="灵动呼吸灯 · 生成过程一目了然">
+          <div class="shot-media">
+            <img class="shot-img" src="media/shot-sprite-breathing.webp" alt="教师精灵呼吸灯生成过程" loading="lazy">
+          </div>
+          <div class="shot-body">
+            <div class="shot-title">💠 呼吸灯动效与实时过程</div>
+            <p class="shot-desc">思考与构思回复时，右上角教师精灵徽标与卡片边框同步点亮柔和呼吸灯，过程清晰可控、不打扰输入。</p>
+            <span class="shot-zoom">🔍 点击查看大图</span>
+          </div>
+        </article>
+
+        <article class="shot-card" tabindex="0" role="button" data-full="media/shot-typing-26.webp" data-title="智能整句打字 · 全键与九键均趁手">
+          <div class="shot-media">
+            <img class="shot-img" src="media/shot-typing-26.webp" alt="26 键流畅整句拼音打字" loading="lazy">
+          </div>
+          <div class="shot-body">
+            <div class="shot-title">⌨️ 教研词汇与整句顺滑联想</div>
+            <p class="shot-desc">针对课堂反馈、约课试听、学科沟通表达专项打磨，整句直出更跟手，支持 26 键与九键自由切换。</p>
+            <span class="shot-zoom">🔍 点击查看大图</span>
+          </div>
+        </article>
+
+        <article class="shot-card" tabindex="0" role="button" data-full="media/shot-phrases.webp" data-title="常用话术与协作卡 · 高频沟通一键发">
+          <div class="shot-media">
+            <img class="shot-img" src="media/shot-phrases.webp" alt="实用话术与协同卡片" loading="lazy">
+          </div>
+          <div class="shot-body">
+            <div class="shot-title">💬 实用话术与课堂交接模板</div>
+            <p class="shot-desc">内置教学随访、约课试听、调课协同与常用校区资料，点开即可填入或发送，告别反复复制粘贴。</p>
+            <span class="shot-zoom">🔍 点击查看大图</span>
+          </div>
+        </article>
+
+        <article class="shot-card" tabindex="0" role="button" data-full="media/shot-workbench.webp" data-title="简洁直观工作台 · 多应用轻松辅助">
+          <div class="shot-media">
+            <img class="shot-img" src="media/shot-workbench.webp" alt="跨应用辅助工作台" loading="lazy">
+          </div>
+          <div class="shot-body">
+            <div class="shot-title">🛠️ 简洁友好的辅助工作台</div>
+            <p class="shot-desc">一键查看辅助状态、快速切换风格版本；在无法直读屏幕的应用中，复制对方消息即可一键生成回复。</p>
+            <span class="shot-zoom">🔍 点击查看大图</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="install">
+      <h2 id="install">📲 三步启用与多端试用说明</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <div>
+            <strong class="step-title">下载安装</strong>
+            <span class="step-desc">选择对应系统点击上方按钮下载安装，旧版可直接覆盖升级。</span>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <div>
+            <strong class="step-title">系统启用</strong>
+            <span class="step-desc">打开「教师精灵输入法」，按引导在系统设置中勾选启用。</span>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <div>
+            <strong class="step-title">切换使用</strong>
+            <span class="step-desc">切换为当前输入法后即可体验流畅打字与助手功能。</span>
+          </div>
+        </div>
+      </div>
+      <div class="log-list" style="margin-top:.7rem;">
+        <div class="log-item"><strong>预发布多端试用贴士：</strong>① <strong>macOS / Windows</strong> 安装后自动启用托盘/菜单栏「教师精灵」桌面呼吸悬浮球，输入家校对话可实时推荐回复，Wi-Fi 下静默自动更新；② <strong>iPhone / iPadOS</strong> 请点击上方按钮通过 Apple TestFlight 加入官方内测（若本机尚未安装，请先在 App Store 安装 TestFlight），安装后在「设置 → 通用 → 键盘」开启「允许完全访问」（iPad 外接物理键盘时点屏幕右下角键盘图标 →「显示键盘」可唤出教师精灵软键盘）；③ <strong>HarmonyOS NEXT</strong> 请通过华为应用市场官方邀测链接安装，安装后在系统键盘设置中启用，<strong>鸿蒙 2/3/4.x</strong> 请直接安装 Android `.apk`。</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="changes">
+      <h2 id="changes">✨ 最新版本动态</h2>
+      <div class="ver-head">
+        <span class="pill" id="changelog-ver-pill">v1.15.0</span>
+        <span>近期体验升级</span>
+      </div>
+      <div class="log-list">
+        <div class="log-item"><strong>移动端语音输入修复与设置简化（Android B135 / iOS B111）：</strong>修复 Android 长语音精修覆盖导致的准确率下降与 30 秒后内容截断，保留完整主识别结果并接入 G4-R6 独立校验下载；修复 iOS 语音无法输入、预热完成后不自动听写、宿主重启后识别结果不上屏及路由异常直接断麦问题。模糊音与错词诊断回传在移动端默认始终开启，移除两端对应设置项，无需再手动配置。</div>
+        <div class="log-item"><strong>iOS 语音启动崩溃修复、选完拼音立即关闭候选、快捷指令内容列表与 G4-R6 离线精修升级（Android B134 / iOS B110 / 鸿蒙 v96 / macOS B112）：</strong>修复 iPhone / iPadOS 启动语音引擎及开通权限后切回键盘时偶发闪退的问题；五端统一选词结束逻辑，主动选完当前拼音对应的全部候选词后立即关闭候选栏并收起后续联想词，分步选词时保持剩余拼音候选不中断；<code>/hs</code> 顾问话术等快捷指令钻取到最细分类后自动展开具体内容列表，消除重复分类标题；同步升级真实教师口语 G4-R6 离线语音精修，并全面对齐 iOS 与 Android 键盘质感、顶栏、展开候选及快捷指令面板体验。</div>
+        <div class="log-item"><strong>新一代端侧语序重排引擎、1 年期全国教研词库扩容、工具包净化及移动端九键直接发送修复（Android B133 / macOS B112 / iOS B109 / 鸿蒙 v95 / Windows B128）：</strong>修复移动与鸿蒙端在九键或中文语义动作场景未点候选词直接点「发送」时误将九键数字写入输入框且未发送的问题，自动提交首选汉字并触发发送且严防数字泄漏；五端同步升级轻量离线语序重排引擎，大幅提升家校沟通、日常聊天与教研场景长句整句首选准确度并减少翻页改字；融入跨年度全国高频教研专词与更丰富的上下文短语联想，清理教研工具包冗余条目让 <code>/zl</code> 资料、问答与活动检索更精准。</div>
+        <div class="log-item"><strong>口语优先词库升级、全国教研专词与联想扩容及选词体验精修（Android B130 / macOS B110）：</strong>融合真实家校沟通高频口语搭配与全国教研专词及上下文联想，长句与九键选词更顺手准确；优化九键高频词排序并修复部分常见高频短语、全拼同音及句内混输误切与前缀误绑，首屏整句更稳定；同步修复 Android 端输入框在途拼音上下文干扰与回删场景智能精排同步。</div>
+        <div class="log-item"><strong>斜杠 <code>/</code> 14 项原子分类全展开、剪贴板胶囊防溢出、长文本停顿编辑与长候选零省略升级（Android B129 / macOS B109 / iOS B107 / 鸿蒙 v93）：</strong>扩展 <code>/</code> 快捷指令展开态为完整 14 项原子分类页签（与收起横滑分类 100% 一一对应）；彻底分离话术与资料，独立拆分「顾问话术 /hs」与「教学话术 /pf」，并将原「短码与资料 / 资料与课表」原子拆分为「快捷短码 /dm」「教研资料 /zl」「公用课表 /kb」「活动打卡 /hd」；修复顶部菜单栏超长剪贴板胶囊溢出屏幕右边界导致关闭按钮无法点击的问题；新增输入超过 6 字且无候选停顿或移光标时的「回退 / 前进 / 清空 / 关闭」智能编辑工具栏（误清空后可直接回退恢复）、修复句末标点残留前词联想，并彻底修复展开候选面板 10～11 字及长句候选被挤压显示 `...` 的问题。</div>
+        <div class="log-item"><strong>Android 键盘质感重塑、超长拼音完整展示与斜杠展开精简升级（Android B128 / macOS B108）：</strong>优化 Android 26 键与九键整盘按键比例与深浅双色立体键帽质感，统一底栏常用标点视觉居中；修复超长拼音预览条尾端截断、长句候选展开单行省略及短词行异常拉宽问题；精简 <code>/</code> 快捷指令展开态顶栏与面板重复“收起”按钮、修复高频标签叠加及说明反引号；同步打磨五端体验诊断与设置可选项，进一步提升输入流畅度与稳定性。</div>
+        <div class="log-item"><strong>极光精灵 <code>/</code> 快捷指令升级、移动端搜狗顺手布局与微信双符号居中修复（Android B127 / macOS B107）：</strong>下线“伴聊”概念并将教师精灵微标融合为 <code>/</code> 快捷指令统一入口（支持个人高频自学习置顶、一键管理短码及日期/时间/剪贴板等动态变量自动展开）；移动端 26 键与九键底栏对齐顺手的「符号｜123 / 返回」顺序、净化空格键并理顺顶栏「公式」与键盘「符号」入口；桌面端修复长句候选与拼音省略号截断问题，彻底根治微信输入成对符号重复并稳定居中光标。</div>
+        <div class="log-item"><strong>端侧语义双塔索引内置、场景②顺承追问与动态词库体验升级（Android B126 / macOS B106）：</strong>主力双端内置 G3 R3 轻量语义编码器与 2,374 条教研知识库 INT8 向量索引（知识召回大幅跃升、日常寒暄零误弹、亚毫秒本地检索），同步上线资料分享与 <code>/zl</code> 检索后的场景②紧凑追问胶囊，并修复 Android 动态学习词条频次显示与 macOS 自动学习开关备份一致性。</div>
+        <div class="log-item"><strong>macOS 成对符号光标居中与 iOS 顶栏「资料」显示修复（macOS B105 / iOS B106）：</strong>修复 macOS 输入成对符号自动补全后光标停留在右半符号后的问题（采用原生 <code>setMarkedText</code> 光标重定位并消除 Shift 残余修饰键与上屏 IPC 时序竞态），以及 iPhone 顶部菜单栏右侧「资料」按钮文字不可见的问题。</div>
+        <div class="log-item"><strong>顶部菜单栏视觉减噪与轻量高亮升级（Android B125 / iOS B105 / 鸿蒙 v92）：</strong>面板打开时顶部菜单按钮保持原有图标与纯净标签，移除激活态替换键盘图标与 `⌨` 前缀，恢复苹果式温和半透明主题胶囊高亮；同时继续支持再次点击原按钮、点击顶栏空白区或下滑面板直返键盘。</div>
+        <div class="log-item"><strong>五端极简设置重构、程序员应用自动英文与搜狗经典九键升级（Android B124 / macOS B104 / iOS B104 / 鸿蒙 v91 / Windows B126）：</strong>扩展识别 Termux、NeoTerm、Acode、Blink Shell、iSH、Cursor、VS Code、Postman 等终端与开发工具，进入后自动切换英文并禁用首字母大写（同步适配硬件键盘焦点与会话内宿主切换）；全端设置页删繁就简，移除冗余引导卡与工程开关；移动与鸿蒙端对齐搜狗经典九键交互、去掉左侧无用「全部」并增强分号 `;` / 冒号 `:` 等按键角标辨识度与数字后半角标点智能辅助。</div>
+        <div class="log-item"><strong>Android 退格按键连删异常热修（Build 123）：</strong>彻底修复特定场景下退格长按或快速回删退出指令面板时偶发持续自动删字的异常，同步加固语音面板退格、触控越界抬手与空编辑框自动停删保护，长按连删更稳更跟手。</div>
+        <div class="log-item"><strong>全五端英文直接上屏与智能选词辅助升级：</strong>Android、iOS/iPadOS、macOS、Windows 与鸿蒙 NEXT 同步升级英文输入体验——字母敲键即刻直上屏、候选栏轻盈提供拼写补全与纠错替换辅助，写英文邮件、网址与学科术语丝滑不卡顿，误纠一退即撤。</div>
+        <div class="log-item"><strong>macOS 安装即用、启动台直达与桌面一键激活全面修复：</strong>安装 macOS `.pkg` 后同步在「应用程序 / 启动台 / Spotlight」显示带图标的「教师精灵输入法」入口，彻底修复新版 macOS 下系统输入法列表不可见、误判未启用及菜单栏不显示切换图标等问题，支持安装向导 2 秒自动检测翻绿并一键激活或打开工作台；Windows 同步强化安装后当前用户会话自动激活，切换即可开打。</div>
+        <div class="log-item"><strong>移动端与平板流式语音稳帧守护、双栏伴聊与选词面板一致性升级：</strong>手机与平板端全面强化流式语音字幕稳定护栏并同步升级 iPad 与鸿蒙平板双栏伴聊排版；优化拼音多音字断词与精准全拼首选项守护，统一展开“全部”候选与收起栏排序一致性并净化“词组”页展示体验；macOS 与 Windows 桌面伴聊同步接入智能触发护栏，彻底减少日常寒暄误弹、专注真实家校沟通建议与草稿润色。</div>
+        <div class="log-item"><strong>macOS 与 Windows 桌面流式语音稳定上屏、多宿主防误删与办公终端防误触升级：</strong>macOS 与 Windows 桌面端同步强化流式语音字幕锚点校验（完整适配表情符号）与无法读取选区/光标移动场景下的非破坏追尾上屏，彻底解决长句口癖过滤与连续口播时偶发吞字、重复或倒插文首问题；同时加强微信、企业微信、浏览器与文档编辑等办公白名单粘贴快捷键保护，避免聊天标题含命令行词汇时误切终端按键模式。</div>
+        <div class="log-item"><strong>Android 九键与全键极速响应、平板自适应多形态键盘与 `/dz` 行内选词升级：</strong>全面优化 Android 九键与全键连续输入解码跟手度，输入更轻快顺滑；针对 Android 平板新增全宽、居中悬浮与双手拇指分体自适应键盘切换，外接物理键盘时自动收起面板仅保留极简顶栏并支持手写笔防误触保护；同步上线 `/dz` 等快捷指令参数行内中文拼音选词与实时预览、句末联想即时收起，以及离线语音防拆词与口语规整护栏。</div>
+        <div class="log-item"><strong>iPadOS 自适应多形态键盘、Apple Pencil 防误触与语音断句保护升级：</strong>iPadOS 新增全宽、居中悬浮与双手拇指分体自适应键盘切换，外接物理键盘时自动收起面板保留极简顶栏，Slash 快捷指令与物理键盘操作路径全端拉齐；强化 Apple Pencil 手写笔键缝防误触及 iPhone/iPad 横竖屏与深浅视觉细节；同步升级离线语音断句保护，完整守护校名专词与中英混说内容。</div>
+        <div class="log-item"><strong>Windows 桌面极光语音胶囊、离线口语规整与多屏精准跟随：</strong>Windows 新增随光标呼出的极光语音胶囊浮窗（支持 `Alt+V`、`Ctrl+Shift+V`、`/yy` 及候选栏麦克风按钮直接开启），静默停顿即自动上屏并支持快捷多档润色或一键恢复原话，切入终端与编程工具自动防误触保护；同步接入离线语音口语规整与扩充教研校园热词纠偏，并强化负坐标多屏混排高分屏光标跟随与无遮挡布局避让。</div>
+        <div class="log-item"><strong>macOS `/` 快捷指令双路分页与回删自动恢复中文：</strong>macOS 在 `/dz`、`/xq` 等指令后输入拼音或筛选结果超过单页时新增左右分页与触控板滚轮翻页（支持键盘上下与翻页键平滑跨页、`1-6`/`⌥1-6` 页内直选），并在临时切换英文后回删回到斜杠起点时自动恢复默认中文拼音模式。</div>
+        <div class="log-item"><strong>iPhone / iPad 与鸿蒙 NEXT `/` 指令参数行内中文选词与实时预览（iOS / 鸿蒙同步升级）：</strong>补全 `/dz` 等快捷指令，输入 `/dz `、`/xq ` 等带参数指令后自动开启行内中文拼音选词并在候选顶栏实时预览中文筛选效果（如输入 `/dz puhuangyu` 直观呈现 `/dz 蒲黄榆` 与命中校区卡片），空格/选词固化中文、命中卡片回车一步直发，保留 `[拼/EN]` 手动切换；同步合入极速冷启优化与离线语音口语/时间/数字格式化升级。</div>
+        <div class="log-item"><strong>Windows 全面体验重塑与 `/` 快捷指令行内中文选词：</strong>Windows 同步支持 `/dz`、`/xq` 等指令后按拼音直接行内选中文与实时预览（支持数字选词、空格上屏、命中卡片回车直发、分页翻页与轻按 Shift 临时切换中英）；全面修复轻按 `Shift` 切换中英文偶发失效、办公场景中文破折号与书名号体验及开发工具下划线与快捷方式透传隔离；候选窗升级高清晰渲染与竖排布局切换、设置与对话窗全面适配深色模式，并同步桌面极光悬浮球与句末联想智能即时收起。</div>
+        <div class="log-item"><strong>macOS `/` 快捷指令行内中文选词、句末联想即刻收起与极光语音升级：</strong>支持 `/dz` 等快捷指令后直接按拼音行内选中文并实时预览结果（例如输入 `/dz puhuangyu` 即刻呈现 `/dz 蒲黄榆` 与中文选词条，支持数字键/空格选字、回车直发卡片及轻按 Shift 临时切换中英）；优化句子输入结束时机判断，打完结尾标点或短暂停顿即刻自动收起联想栏不再滞留屏幕；同步上线 macOS 桌面极光语音悬浮体验与全面扩充的教研校园离线热词纠偏。</div>
+        <div class="log-item"><strong>PC 端 `/` 彻底重构与离线语音校园热词音素纠偏升级（macOS / Windows）：</strong>重构 Slash 宿主分级与防误触体系——办公/聊天/浏览器白名单护航教师场景，Terminal/iTerm2/VSCode/Claude Code/Antigravity 等终端/IDE 裸 `/` 零延迟透传并支持「智能 / 仅快捷键 / 总是自动」三档与自定义透传应用，全局 `⌥/`（macOS）与 `Alt+/`（Windows）随时强切呼出，修复 `/cd`/`/ls`/`/gz1`/`///` 等纯 ASCII 误命中与长路径多斜杠逃生，Windows 补齐竖排双行预览与半角 `/` 直通；同步大幅净化并扩容教研、公办校、校区及中英混说离线语音热词。</div>
+        <div class="log-item"><strong>PC 端 `/skills` 等斜杠命令原样选中与空格直退中文（macOS / Windows）：</strong>优化程序员与终端 TUI 输入 `/skills` 等非内建 `/` 指令体验——取消误命中兜底话术并首项直接提供「原样 /skills」一键选中上屏（Enter / Tab / ⌥1 / Alt+1），按空格即可直出 `/skills ` 并立刻退回中文拼音模式继续输入中文，同时保留 `/gz`、`/dz` 等教研快捷指令秒搜。</div>
+        <div class="log-item"><strong>macOS 零注销一键启用、`/` 快捷指令瞬时响应与 Windows 全面追齐：</strong>macOS 安装包自动完成系统输入法注册，安装后弹窗一键引导启用与试打、全程无需注销退出；全端 `/` 快捷指令（如 `/dz`）重构为毫秒级瞬时检索、彻底消除打字卡顿；Windows 端全面追齐 macOS（更新签名校验、开机托盘自启、剪贴板实时伴聊与悬浮球换语气、微信/企微/钉钉/飞书备注识别、15 分钟云同步、34 城词库、Alt 快捷键与多尺寸托盘图标）。</div>
+        <div class="log-item"><strong>全端极速响应与九键整句召回升级：</strong>优化端侧长句模型调度与前缀分块加速，26 键连续输入解码延迟降低 15%~22%，同时重构九键一阶段召回与首屏整句配额布局，首屏整句覆盖更全更准；iOS 端同步切至原生系统加密并升级 TestFlight 自动分发。</div>
+        <div class="log-item"><strong>日常口语与教研家校输入更精准：</strong>全新升级离线整句理解能力，深度贴合日常沟通与家校交流表达习惯，九键整句、高频口语与教学用语首选更准，同时保持轻快跟手。</div>
+        <div class="log-item"><strong>教培专词、周边名校与高频话术同步扩充（五端同步）：</strong>全端内置更丰富的教研专词、高频公办中小学名称简称与多场景实用话术，专业词汇与校区校名顺滑直出。</div>
+        <div class="log-item"><strong>个人专属词包五端一键导入与隐私守护：</strong>Android / iOS / macOS / 鸿蒙 NEXT / Windows 统一支持个人常用词包本地导入与自动脱敏过滤，高频常用表达按需生效、更省内存更安心。</div>
+        <div class="log-item"><strong>常用汉字扩至 12,000+ 字 &amp; 主词库深度净化：</strong>补全《通用规范汉字表》8,105 字及常见人名、地名与学科专用字，彻底清洗主词库噪词并补齐口语搭配与中英固定词组，配合本地城市地标加权与周更热词同步，生僻单字、专名与日常口语更容易一次打出。</div>
+        <div class="log-item"><strong>前 512 字连续上下文语义记忆（五端同步）：</strong>显著扩展输入时的连续对话上下文感知范围，在长对话、教学反馈与跨句表达中更准确区分同音词，上下文越连贯选字越稳。</div>
+        <div class="log-item"><strong>个人输入习惯即时学习 &amp; 长按遗忘净化：</strong>选中上屏即时记住个人高频搭配，长按删除或遗忘候选立竿见影清除联想，绝不抢占常用默认首选并严格隔离纯英文记忆防止串味。</div>
+        <div class="log-item"><strong>响应更迅捷、五端安装包与内存同步瘦身：</strong>全面升级五端词典压缩格式与本地并行推理速度，冷启动更轻快，按键跟手度与尾延迟同步收紧，安装包体积明显下降。</div>
+        <div class="log-item"><strong>智能云端长句纠错上线（可选开启）：</strong>针对超长整句与热门新词生僻词，全五端新增隐私安全的云端整句纠错助推；功能默认关闭、可按需开启，仅传递脱敏后的纯字母拼音或九键数字序列，绝不上传任何已上屏文字、密码框或敏感信息。</div>
+        <div class="log-item"><strong>简拼、全简混输与长句连续输入更精准：</strong>统一升级纯简拼多词与全简混输解码能力（如「zyrmgbdt」直出「中央人民广播电台」、「zhey」支持「这样」、「jtfengherili」直出「今天风和日丽」），同步扩大单句整段联想识别长度并优化打字跟手速度。</div>
+        <div class="log-item"><strong>展开选字「单字」全量展示修复：</strong>修复输入双音节或多音节词时切换「单字」面板被首音节单字覆盖、导致常见单字无法选出的问题，完整展示对应读音全部单字。</div>
+        <div class="log-item"><strong>剪贴板支持 100 条历史与使用统计（全五端同步）：</strong>剪贴板容量扩容至最近 100 条并确保跨版本升级无缝继承旧记录不丢失，每条均清晰展示精确到秒的记录时间与累计使用次数。</div>
+        <div class="log-item"><strong>五端统一智能神经精排全面升级：</strong>升级整句上下文神经语言模型与候选排序器，深度融合教研家校与多体裁语料，26 键与九键首选、长句上下文消歧与教研专词上屏显著更准；Apple 平台采用原生 CoreML 加速、Android / Windows / 鸿蒙采用纯 C++17 INT8 推理，五端打字结果高度一致且轻快跟手。</div>
+        <div class="log-item"><strong>全端语音停顿自动上屏提速至 1.2 秒：</strong>手机、电脑与鸿蒙多端语音录入静默自动上屏统一由 2 秒收紧为 1.2 秒，停顿即刻流畅上屏并无缝延续下一句。</div>
+        <div class="log-item"><strong>iPhone / iPad 九键真实拼音显示、跟手提速与语音极简体验：</strong>九键候选栏同步显示核心切分出的真实拼音片段，大幅优化击键触感与主线程响应速度；点顶栏语音图标打开即直接持续收音，首次点击仅跳转开启 15 分钟快速授权。</div>
+        <div class="log-item"><strong>macOS 钉钉等办公软件唤起修复 &amp; `/` 快捷指令完整显示：</strong>修复特定办公应用偶发无法唤起输入法与候选窗的问题，并确保行内 `/` 快捷指令面板完整展示全部 9 项教师常用入口。</div>
+        <div class="log-item"><strong>鸿蒙 NEXT 剪贴板安全控件合规升级：</strong>全面迁至系统安全粘贴控件在老师主动点击时读取剪贴板，后台零静默读取，充分守护师生隐私。</div>
+        <div class="log-item"><strong>顶栏 `#` 符号图标升级与界面减法收口（Android / iOS / 鸿蒙）：</strong>键盘顶栏清晰划分为「左侧输入核心（`#` 符号 / 语音 / 表情 / 剪贴板）+ 右侧教师工具（话术 / 资料 / ✨ 教师精灵）」，去除顶栏中间提示文案改为纯粹留白，手机屏幕展示更清爽不拥挤；右上角 ✨ 教师精灵常驻，轻点或长按均可直接展开极简 3 段式伴聊卡片，主应用页面聚焦输入法设置与云同步管理。</div>
+        <div class="log-item"><strong>电脑端对齐双域交互框架（macOS）：</strong>候选框顶栏、系统输入法菜单、桌面悬浮球右键菜单与教师工作台同步梳理为「左侧输入核心（符号公式 / 语音 / 表情 / 剪贴板）+ 右侧教师精灵与教研工具（话术 / 资料 / ✨ 伴聊推荐与去AI润色）」，操作路径清晰统一。</div>
+        <div class="log-item"><strong>高置信轻推与去 AI 腔自然声纹：</strong>仅在家长明确提问或发送资料跟进等高把握场景温柔提示，日常打字零打扰；推荐回复自动过滤生硬客套措辞，随教师每次微调、改写与采用在本地安静贴近个人表达习惯。</div>
+        <div class="log-item"><strong>电脑端批量课后反馈与发错群守护（macOS / Windows）：</strong>新增 `/pf` 与托盘「批量课后反馈」工具，一次生成至多 60 份高差异化反馈防止家长群撞衫；发送前自动检查聊天对象错配与学员手机号防漏打码，发出资料后顺势衔接跟进话术。</div>
+        <div class="log-item"><strong>教师精灵伴聊极简 3 段式重塑：</strong>去除预设场景示例、备选堆叠与冗余按钮，专注当前真实对话单卡推荐（无上下文时展示冷静空态引导），支持横滑换语气与一键上屏。</div>
+        <div class="log-item"><strong>PC 桌面极光呼吸教师精灵、实时回复推荐与后台静默更新：</strong>macOS 与 Windows 新增零打扰桌面极光呼吸悬浮球与独立推荐浮窗，输入家校沟通语境后自动推荐高契合回复并一键上屏；同时支持连接 Wi-Fi 或有线网络时在后台自动完成校验与静默升级。</div>
+        <div class="log-item"><strong>macOS Shift+Enter 防误切 &amp; 云盘分类关键词联合快筛：</strong>大幅强化 Shift+Enter 等组合键防误切中英防护，换行沟通更跟手；云盘面板支持跨目录自动检索，并可将分类胶囊与搜索关键词组合精确筛选。</div>
+        <div class="log-item"><strong>iPadOS 独立大屏端上线 &amp; iPhone 语音稳定性提升：</strong>iPad 新增原生 5 行宽屏全键盘（含数字标点行与双 Shift）、多栏宽屏辅助面板及双栏教师工作台；iPhone 语音面板长时待机更稳定并精简顶栏布局。</div>
+        <div class="log-item"><strong>HarmonyOS NEXT 全面追齐多端完整体验：</strong>补齐冷启动零掉帧响应、深浅色响应式顶栏、双层候选条与 4 标签展开面板、语音输入静音自动上屏、云盘跨库搜索与 10 模块工作台，内存占用大幅下降。</div>
+        <div class="log-item"><strong>一键极简开启教师精灵，点击即用：</strong>简化启用链路，取消繁琐的多步系统授权弹窗与阻塞等待，点击键盘或工具栏入口即可随时生成回复建议。</div>
+        <div class="log-item"><strong>设置、伴聊与语音输入视觉体验全面统一：</strong>支持「跟随系统 / 浅色 / 深色」三态外观自由切换，统一卡片圆角、按钮风格与极光质感，并同步适配新东方员工登录页深浅色模式。</div>
+        <div class="log-item"><strong>Wi-Fi 环境下静默后台预置资源：</strong>仅在连接不计费 Wi-Fi 且本地存储空间与电量充足时于后台静默下载安装语音与词库资源，全程零弹窗、不打断日常打字与语音输入。</div>
+        <div class="log-item"><strong>全端体验同步齐飞：</strong>Android、iOS、macOS、Windows 与鸿蒙版同步补齐双拼切换、隐私脱敏保护、全功能教师工作台与语音一键润色体验。</div>
+        <div class="log-item"><strong>iOS 端全面对齐最新版本能力：</strong>同步升级整句拼音与六大双拼输入、7 套键帽配色与 7 档高度预设、10 模块教师工作台与端侧语义秒搜、教师精灵暗夜极光伴聊，以及支持 514 教研热词与 3 态一键润色的语音输入体验。</div>
+        <div class="log-item"><strong>精确拼音候选防抢占与存量记忆自动清理（五端同步）：</strong>进一步加固精确全拼的候选保护规则，即使此前曾误选或输入过形近错字词，再次正确拼写时也不会借由历史词频或上下文联想抢占常用全拼首位；并在升级后自动清理旧版遗留的不匹配记忆，保留个人自定义短码缩写，无需手动清除缓存。</div>
+        <div class="log-item"><strong>更防误纠与更轻快省内存（五端同步优化）：</strong>收紧全键中心防误纠保护，正常打字不再被邻键误改；保护常见英文缩写与专业术语零误改；并重构词典索引为按需轻量化加载，显著减少内存占用、冷启动与首字响应更轻快跟手。</div>
+        <div class="log-item"><strong>英文打字联想与错拼纠错全面上线：</strong>支持英文单词与常见短语连续联想推荐，打错字母、多打或漏打时可自动推荐正确拼写并保留原始输入以防误纠，同时记住个人常用搭配，全端同步升级。</div>
+        <div class="log-item"><strong>中文语境消歧与手滑容错更精准：</strong>结合前文语境更准确区分同音字词，轻触键帽边缘手滑时智能结合上下文联合判断，家校沟通与日常闲聊联想场景各自更贴切。</div>
+        <div class="log-item"><strong>26 键打字手感全面精修：</strong>英文模式下自动切换为清晰半角标点角标；中英切换不断词、继续顺畅输入；大写锁定切换更加跟手零闪烁；中文连拼减少斜滑误触；长按句号支持多种标点快选，填写邮箱、网址与英文句首自动切换更贴心。</div>
+        <div class="log-item"><strong>空格长按语音 &amp; 统一数字键盘入口：</strong>轻按滑动空格键照常左右移光标，长按空格即可一键呼出语音听写；26 键与九键左下角统一改为直达“123”纯数字小键盘，操作习惯一以贯之。</div>
+        <div class="log-item"><strong>九键键盘布局更顺手 &amp; 呼吸光效更柔和：</strong>精简多余“重输”与重复数字入口，左下角切换“123”纯数字键盘，常用标点收拢至左侧快捷栏，底部保留“123 | 超宽空格 | 中/英”，右上退格与发送升级为双倍高大键；并柔化回复卡片呼吸光效，阅读建议更沉稳舒适。</div>
+        <div class="log-item"><strong>柔和呼吸灯视觉升级：</strong>全新平滑呼吸灯动效，生成回复与思考过程反馈更细腻自然，日常打字依然轻快省电。</div>
+        <div class="log-item"><strong>回复建议增设清晰线框：</strong>生成完成后建议内容以独立线框清晰框选，点击按钮边界更明确，告别纯文字悬浮感。</div>
+        <div class="log-item"><strong>回复直达更快一步：</strong>精简多余等待环节，减少等待时间，结合已核实信息稳定输出自然建议。</div>
+        <div class="log-item"><strong>更简洁友好的跨应用工作台：</strong>去除复杂信息干扰，精炼为清晰直观的单卡入口与快捷操作按钮。</div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>教师精灵输入法 · 专注教师与教研场景的多端输入法</span>
+      <a href="internal.html" class="portal-link">🔒 研发入口</a>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-inner">
+      <div class="lightbox-head">
+        <span id="lightbox-title"></span>
+        <button type="button" class="lightbox-close" id="lightbox-close">关闭 ✕</button>
+      </div>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      if (/MicroMessenger/i.test(navigator.userAgent)) {
+        document.getElementById('wechat-tip').style.display = 'block';
+      }
+
+      const turboBtn = document.getElementById('turbo-btn');
+      const macosBtn = document.getElementById('macos-btn');
+      const windowsBtn = document.getElementById('windows-btn');
+      const progressWrap = document.getElementById('progress-wrap');
+      const progressFill = document.getElementById('progress-fill');
+      const progressText = document.getElementById('progress-text');
+
+      let manifestData = null;
+      let fallbackUrl = '教师精灵输入法-1.15.0.apk';
+      let currentOs = 'android';
+
+      async function sha256Hex(buffer) {
+        const digest = await crypto.subtle.digest('SHA-256', buffer);
+        return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+
+      fetch('manifest.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (!data) return;
+          manifestData = data;
+          const pkg = data.apk || data.universal || data.arm64;
+          const verTag = 'v' + data.version;
+          document.getElementById('ver-pill').textContent = verTag;
+          document.getElementById('date-pill').textContent = (data.updated_at || '').slice(0, 10);
+          document.getElementById('changelog-ver-pill').textContent = verTag;
+          document.getElementById('apk-ver-meta').textContent = verTag;
+          document.getElementById('harmony-ver-meta').textContent = verTag;
+          if (pkg && typeof pkg.mib === 'number') {
+            document.getElementById('apk-size').textContent = pkg.mib.toFixed(1);
+          }
+          if (pkg) {
+            fallbackUrl = pkg.tos_url || pkg.mirror_ghfast || pkg.github_url || fallbackUrl;
+          }
+          const plats = data.platforms || {};
+          if (plats.harmonyos) {
+            document.getElementById('harmony-ver-meta').textContent = verTag;
+            const hSize = document.getElementById('harmony-size');
+            if (hSize && typeof plats.harmonyos.mib === 'number') {
+              hSize.textContent = plats.harmonyos.mib.toFixed(1);
+            }
+          }
+          if (plats.macos) {
+            document.getElementById('macos-ver-meta').textContent = verTag;
+            if (typeof plats.macos.mib === 'number') {
+              document.getElementById('macos-size').textContent = plats.macos.mib.toFixed(1);
+            }
+          }
+          if (plats.ios) {
+            const iVer = document.getElementById('ios-ver-meta');
+            if (iVer) iVer.textContent = verTag;
+            const iSize = document.getElementById('ios-size');
+            if (iSize && typeof plats.ios.mib === 'number') {
+              iSize.textContent = plats.ios.mib.toFixed(1);
+            }
+          }
+          if (plats.windows) {
+            document.getElementById('windows-ver-meta').textContent = verTag;
+            if (typeof plats.windows.mib === 'number') {
+              document.getElementById('windows-size').textContent = plats.windows.mib.toFixed(1);
+            }
+          }
+        })
+        .catch(() => {});
+
+      async function startTurboDownload(info, btn, mimeType, backupUrl) {
+        if (info && info.tos_url) {
+          window.location.href = info.tos_url;
+          return;
+        }
+        if (!info || !info.chunks || !info.chunks.length) {
+          if (backupUrl) window.location.href = backupUrl;
+          return;
+        }
+        const chunks = info.chunks;
+        const results = new Array(chunks.length);
+        const loadedPerChunk = new Array(chunks.length).fill(0);
+        const totalBytes = info.bytes;
+        const startedAt = performance.now();
+        const origLabel = btn.textContent;
+
+        btn.disabled = true;
+        progressWrap.style.display = 'block';
+        progressFill.style.width = '0%';
+        progressText.textContent = '正在连接高速下载通道，准备下载 ' + info.filename + '…';
+
+        function renderProgress(extra) {
+          const done = loadedPerChunk.reduce((a, b) => a + b, 0);
+          const pct = Math.min(100, (done * 100) / totalBytes);
+          const sec = Math.max(0.1, (performance.now() - startedAt) / 1000);
+          const speed = (done / 1048576) / sec;
+          progressFill.style.width = pct.toFixed(1) + '%';
+          progressText.textContent = extra || (
+            '高速下载中 ' + (done / 1048576).toFixed(1) + ' / ' + (totalBytes / 1048576).toFixed(1) +
+            ' MB (' + pct.toFixed(0) + '%) · ' + speed.toFixed(2) + ' MB/s'
+          );
+        }
+
+        let cursor = 0;
+        async function worker() {
+          while (cursor < chunks.length) {
+            const idx = cursor++;
+            const meta = chunks[idx];
+            const chunkUrl = meta.sha256
+              ? (meta.path + (meta.path.indexOf('?') >= 0 ? '&' : '?') + 'v=' + meta.sha256.slice(0, 12))
+              : meta.path;
+            let attempt = 0;
+            while (true) {
+              attempt++;
+              try {
+                const resp = await fetch(chunkUrl, { cache: 'force-cache' });
+                if (!resp.ok) throw new Error('HTTP ' + resp.status);
+                const reader = resp.body && resp.body.getReader ? resp.body.getReader() : null;
+                let buf;
+                if (reader) {
+                  const parts = [];
+                  let rec = 0;
+                  while (true) {
+                    const step = await reader.read();
+                    if (step.done) break;
+                    parts.push(step.value);
+                    rec += step.value.byteLength;
+                    loadedPerChunk[idx] = rec;
+                    renderProgress();
+                  }
+                  const merged = new Uint8Array(rec);
+                  let off = 0;
+                  for (const p of parts) { merged.set(p, off); off += p.byteLength; }
+                  buf = merged.buffer;
+                } else {
+                  buf = await resp.arrayBuffer();
+                  loadedPerChunk[idx] = buf.byteLength;
+                  renderProgress();
+                }
+                if (crypto && crypto.subtle && meta.sha256) {
+                  const hex = await sha256Hex(buf);
+                  if (hex !== meta.sha256) throw new Error('校验未通过');
+                }
+                results[idx] = buf;
+                break;
+              } catch (err) {
+                if (attempt >= 3) throw err;
+                await new Promise(r => setTimeout(r, 400 * attempt));
+              }
+            }
+          }
+        }
+
+        try {
+          const concurrency = Math.min(8, chunks.length);
+          const pool = [];
+          for (let w = 0; w < concurrency; w++) pool.push(worker());
+          await Promise.all(pool);
+          renderProgress('✅ 校验通过，正在保存 ' + info.filename + '…');
+          const blob = new Blob(results, { type: mimeType || 'application/octet-stream' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = info.filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 60000);
+          btn.disabled = false;
+          btn.textContent = '✅ 下载完成，点击可重新下载';
+        } catch (err) {
+          progressText.textContent = '⚠️ 当前线路繁忙，正在切换备用线路…';
+          btn.disabled = false;
+          btn.textContent = origLabel;
+          if (backupUrl) window.location.href = backupUrl;
+        }
+      }
+
+      turboBtn.addEventListener('click', () => {
+        const info = manifestData && (manifestData.apk || manifestData.universal || manifestData.arm64);
+        startTurboDownload(info, turboBtn, 'application/vnd.android.package-archive', fallbackUrl);
+      });
+      macosBtn.addEventListener('click', () => {
+        const info = manifestData && manifestData.platforms && manifestData.platforms.macos;
+        startTurboDownload(info, macosBtn, 'application/octet-stream', '');
+      });
+      windowsBtn.addEventListener('click', () => {
+        const info = manifestData && manifestData.platforms && manifestData.platforms.windows;
+        startTurboDownload(info, windowsBtn, 'application/octet-stream', '');
+      });
+
+      const osTabs = Array.from(document.querySelectorAll('.os-tab'));
+      const osPanels = Array.from(document.querySelectorAll('.os-panel'));
+      function selectOs(os) {
+        currentOs = os;
+        osTabs.forEach(t => t.classList.toggle('active', t.dataset.os === os));
+        osPanels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + os));
+      }
+      osTabs.forEach(t => t.addEventListener('click', () => selectOs(t.dataset.os)));
+      const ua = navigator.userAgent || '';
+      if (/OpenHarmony|HarmonyOS/i.test(ua) && !/Android/i.test(ua)) selectOs('harmony');
+      else if (/Android|HarmonyOS/i.test(ua)) selectOs('android');
+      else if (/iPhone|iPad|iPod/i.test(ua)) selectOs('ios');
+      else if (/Windows/i.test(ua)) selectOs('windows');
+      else if (/Macintosh|Mac OS X/i.test(ua)) selectOs('macos');
+
+      // 截图点击放大预览
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxClose = document.getElementById('lightbox-close');
+      function openLightbox(src, title) {
+        if (!lightbox || !lightboxImg) return;
+        lightboxImg.src = src;
+        lightboxImg.alt = title || '';
+        if (lightboxTitle) lightboxTitle.textContent = title || '';
+        lightbox.classList.add('open');
+      }
+      function closeLightbox() {
+        if (!lightbox) return;
+        lightbox.classList.remove('open');
+        if (lightboxImg) lightboxImg.src = '';
+      }
+      document.querySelectorAll('.shot-card').forEach(card => {
+        const trigger = () => openLightbox(card.dataset.full, card.dataset.title);
+        card.addEventListener('click', trigger);
+        card.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            trigger();
+          }
+        });
+      });
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+      if (lightbox) {
+        lightbox.addEventListener('click', e => {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeLightbox();
+      });
+
+      const rootEl = document.documentElement;
+      const metaTheme = document.getElementById('meta-theme-color');
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const themeLabel = document.getElementById('theme-label');
+      const mqlDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+      const SUN_SVG = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>';
+      const MOON_SVG = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+
+      function getSavedTheme() {
+        try { return localStorage.getItem('tpa_site_theme'); } catch (e) { return null; }
+      }
+      function resolveAutoTheme() {
+        const hour = new Date().getHours();
+        return (mqlDark && mqlDark.matches) || hour >= 20 || hour < 7 ? 'dark' : 'light';
+      }
+      function applySiteTheme(theme, persist) {
+        rootEl.setAttribute('data-theme', theme);
+        if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#0b1120' : '#f1f5f9');
+        if (persist) {
+          try { localStorage.setItem('tpa_site_theme', theme); } catch (e) {}
+        }
+        const isDark = theme === 'dark';
+        if (themeIcon) themeIcon.innerHTML = isDark ? SUN_SVG : MOON_SVG;
+        if (themeLabel) themeLabel.textContent = isDark ? '浅色' : '深色';
+        if (themeToggle) {
+          themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+          themeToggle.setAttribute('title', isDark ? '当前深色护眼模式，点击切换浅色' : '当前浅色模式，点击切换深色');
+        }
+      }
+      applySiteTheme(rootEl.getAttribute('data-theme') || resolveAutoTheme(), false);
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const cur = rootEl.getAttribute('data-theme') || resolveAutoTheme();
+          applySiteTheme(cur === 'dark' ? 'light' : 'dark', true);
+        });
+      }
+      if (mqlDark) {
+        const onSysChange = () => {
+          const saved = getSavedTheme();
+          if (saved !== 'dark' && saved !== 'light') applySiteTheme(resolveAutoTheme(), false);
+        };
+        if (mqlDark.addEventListener) mqlDark.addEventListener('change', onSysChange);
+        else if (mqlDark.addListener) mqlDark.addListener(onSysChange);
+      }
+    })();
+  </script>
+</body>
+</html>
