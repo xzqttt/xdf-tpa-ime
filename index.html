@@ -228,6 +228,31 @@ td:nth-child(2){color:var(--accent);font-weight:650}
 @media(max-width:1080px){.share{margin-right:-12px}}
 @media(max-width:767px){.share{margin-right:0}#notice{right:-70px}.tools{gap:4px}}
 @media(max-width:370px){.brand{font-size:15px;gap:4px}.brand img{width:27px;height:27px}.tools{gap:0}.tools .icon{background:transparent;border:0}}
+.videos{padding-top:36px}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 28px;margin-top:32px}
+.clip{display:flex;flex-direction:column;gap:8px;align-items:stretch;text-align:left;border-radius:18px}
+.clip strong{font-size:20px;margin-top:6px;line-height:1.45}
+.clip:hover strong{color:var(--accent)}
+.poster{position:relative;display:block;border-radius:16px;border:1px solid var(--line);background:var(--paper);overflow:hidden}
+.poster img{display:block;width:100%;aspect-ratio:1.125;object-fit:cover;object-position:top}
+.poster span{position:absolute;right:10px;bottom:10px;padding:5px 12px;font-size:13px;border-radius:20px;color:white;background:#122443e8}
+.clip:hover .poster span{background:var(--button)}
+.how,#caption{color:var(--soft);font-size:15px;line-height:1.75}
+.voice-guide{padding-bottom:26px}.stills{border-top:1px solid var(--line)}
+dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border-radius:12px}
+#caption{margin:14px 8px 6px}
+#controls .row{margin:0 8px;color:var(--accent);gap:12px}
+#controls button{min-height:44px;color:var(--accent);font-size:15px;font-weight:600}
+#position{font-size:14px;color:var(--muted)}
+#title{font-size:18px}
+@media(max-width:960px){.clips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+ .clips{display:block;margin-top:20px}
+ .clip{width:100%;display:grid;grid-template-columns:30% 1fr;gap:6px 16px;padding:18px 0;border-top:1px solid var(--line);border-radius:0}
+ .poster{grid-row:1/3;align-self:center;border-radius:10px}.poster span{font-size:11px;bottom:4px;right:4px;padding:2px 6px}
+ .clip strong{font-size:17px;margin:0}.how{font-size:14px}
+ #title{font-size:16px}dialog{padding:10px}
+}
   </style>
 </head>
 <body id="top">
@@ -375,8 +400,68 @@ td:nth-child(2){color:var(--accent);font-weight:650}
  <p class="note">长句连续输入两轮，每轮 516 次触屏，包含 24 个逗号、12 个句号。两轮正文和标点都与预期一致，系统记录 827 帧中有 16 帧卡顿。</p>
  <p class="note">另测 60 句中英混合键盘输入，首选命中 56 句，前三命中 59 句。小样本专项测试不计入上方总数，也不代表语音识别效果。</p></details>
  <p class="note">2026 年 12 月 13 日 · Android v1.15.0 B168 模拟器离线回放。首选要求第一个候选与目标全文相同。结果受题目比例、设备和个人词库影响，其他平台与真机体验可能不同。</p>
-</section><section class="wrap block features" id="showcase"><div>
- <div class="section-title">键盘实景</div><h2>从一句话到一份通知</h2><button class="choice" data-src="media/shot-typing-26.webp" aria-pressed="true"><strong>聊天时，整句连着打<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>全键或九键都能用离线拼音。想把 nihao 原样发出去？手机上拼音还在候选栏时，按回车箭头就能输入字母。</span></button>
+</section><section class="wrap block videos" id="showcase">
+ <div class="section-title">功能实录 · Android</div>
+ <h2>一个操作，一段实录</h2>
+ <p class="note">用模拟器录下实际操作，键盘上方是测试输入框。视频无声，点开才加载。</p>
+ <div class="clips">
+  <button class="clip" data-file="media/demo.mp4" aria-label="播放点候选，汉字直接上屏">
+   <span class="poster"><img loading="lazy" src="media/demo.webp" alt=""><span>▶　6 秒</span></span>
+   <strong>点候选，汉字直接上屏</strong><span class="how">输入 nihao，点候选「你好」。上方的拼音变成汉字，候选栏随即收起，公式、语音等工具重新出现。</span>
+  </button>
+  <button class="clip" data-file="media/split.mp4" aria-label="播放分段选词，接着打剩下的拼音">
+   <span class="poster"><img loading="lazy" src="media/split.webp" alt=""><span>▶　11 秒</span></span>
+   <strong>分段选词，接着打剩下的拼音</strong><span class="how">先选「测试」，再点「好多」。此时只剩 duan，候选栏继续显示。选完「段」，整句就留在输入框里。</span>
+  </button>
+  <button class="clip" data-file="media/comma.mp4" aria-label="播放一句话和逗号一起输入">
+   <span class="poster"><img loading="lazy" src="media/comma.webp" alt=""><span>▶　11 秒</span></span>
+   <strong>一句话和逗号一起输入</strong><span class="how">连打「明天晚上一起吃饭」的拼音，确认首选正确后直接按逗号，句子和中文逗号一起上屏，省一次选词。</span>
+  </button>
+  <button class="clip" data-file="media/raw.mp4" aria-label="播放按回车，保留原拼音">
+   <span class="poster"><img loading="lazy" src="media/raw.webp" alt=""><span>▶　6 秒</span></span>
+   <strong>按回车，保留原拼音</strong><span class="how">同样输入 nihao，改点右下角的回车箭头。字母会留在输入框，这一次不会发送消息。</span>
+  </button>
+  <button class="clip" data-file="media/t9.mp4" aria-label="播放换到九键，打一声招呼">
+   <span class="poster"><img loading="lazy" src="media/t9.webp" alt=""><span>▶　10 秒</span></span>
+   <strong>换到九键，打一声招呼</strong><span class="how">打开左上角菜单，点「切九键」。依次点 6、4、4、2、6，选「你好」。想换回来，再打开同一菜单。</span>
+  </button>
+  <button class="clip" data-file="media/readings.mp4" aria-label="播放分清「及时」和「其实」">
+   <span class="poster"><img loading="lazy" src="media/readings.webp" alt=""><span>▶　10 秒</span></span>
+   <strong>分清「及时」和「其实」</strong><span class="how">试着分别输入 jishi 和 qishi。这次实录里首选依次是「及时」「其实」。个人词库和上文可能影响排序。</span>
+  </button>
+  <button class="clip" data-file="media/mixed.mp4" aria-label="播放一句话里切换中英文">
+   <span class="poster"><img loading="lazy" src="media/mixed.webp" alt=""><span>▶　12 秒</span></span>
+   <strong>一句话里切换中英文</strong><span class="how">先用拼音打出「明天」，切到英文输入 ok，再切回中文打「吗」。英文字母直接保留，不用另外复制。</span>
+  </button>
+  <button class="clip" data-file="media/english.mp4" aria-label="播放英文单词可以接着选">
+   <span class="poster"><img loading="lazy" src="media/english.webp" alt=""><span>▶　8 秒</span></span>
+   <strong>英文单词可以接着选</strong><span class="how">切到英文，输入 mobile 后按空格，点 phone 就得到 mobile phone。英文键盘还能接着推荐 call、number 等词。</span>
+  </button>
+  <button class="clip" data-file="media/program.mp4" aria-label="播放敲一对括号，光标留在中间">
+   <span class="poster"><img loading="lazy" src="media/program.webp" alt=""><span>▶　9 秒</span></span>
+   <strong>敲一对括号，光标留在中间</strong><span class="how">输入 print，按回车保留字母。打开 ∑ → 编程，点一次 ()，就能在括号里继续填参数。</span>
+  </button>
+  <button class="clip" data-file="media/paste.mp4" aria-label="播放换个对话，接着粘贴">
+   <span class="poster"><img loading="lazy" src="media/paste.webp" alt=""><span>▶　6 秒</span></span>
+   <strong>换个对话，接着粘贴</strong><span class="how">复制一段通知，切到另一个输入框。顶栏出现「粘贴」时点一下，整段文字就填好了。点右边的 × 可以收起提示。</span>
+  </button>
+  <button class="clip" data-file="media/school.mp4" aria-label="播放排课时间一口气打完">
+   <span class="poster"><img loading="lazy" src="media/school.webp" alt=""><span>▶　10 秒</span></span>
+   <strong>排课时间一口气打完</strong><span class="how">连打 zhou wu xia wu san dian shang ke，中间不用按空格。看到「周五下午三点上课」排在第一位，再按空格确认整句。</span>
+  </button>
+  <button class="clip" data-file="media/math.mp4" aria-label="播放输入可以修改的 x²">
+   <span class="poster"><img loading="lazy" src="media/math.webp" alt=""><span>▶　6 秒</span></span>
+   <strong>输入可以修改的 x²</strong><span class="how">先打 x，按回车保留字母，再点顶栏的 ∑，在「学科公式」里选 ²。输入框里是两个可编辑字符，可以逐个删除。</span>
+  </button>
+ </div>
+</section>
+<details class="wrap voice-guide">
+ <summary>用语音输入一段话，怎么开始和结束？</summary>
+ <p>在 Android 上，先点输入框，再点键盘顶部的麦克风。首次使用按提示准备语音资源并允许麦克风权限。看到正在听写的提示后，再开始说话。</p>
+ <p class="note">先试一句「周五下午三点上课」。停顿后查看输入框，确认时间和标点再发送。说错了可以直接在输入框修改。提交中文拼音后，顶部工具栏会重新出现。</p>
+</details>
+<section class="wrap block features stills"><div>
+ <div class="section-title">更多功能 · 界面示意</div><h2>常用工具就在键盘里</h2><button class="choice" data-src="media/shot-typing-26.webp" aria-pressed="true"><strong>聊天时，整句连着打<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>全键或九键都能用离线拼音。想把 nihao 原样发出去？手机上拼音还在候选栏时，按回车箭头就能输入字母。</span></button>
 <button class="choice" data-src="media/shot-phrases.webp" aria-pressed="false"><strong>常发的通知，点一下就能用<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>把开会地址、课程提醒和作业要求存进常用语。下次选中插入，改好时间再发。</span></button>
 <button class="choice" data-src="media/shot-sprite-ready.webp" aria-pressed="false"><strong>家长问起学习进度，先看回复建议<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>借助教师精灵起草回复。确认学生情况、补上具体细节，再由你决定发什么。</span></button>
 <button class="choice" data-src="media/shot-workbench.webp" aria-pressed="false"><strong>从键盘打开工作台<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>写消息时打开工作台，查找常用工具，再回到当前输入框继续写。</span></button>
@@ -476,6 +561,11 @@ td:nth-child(2){color:var(--accent);font-weight:650}
 <footer class="wrap"><a href="#top">教师精灵输入法 ↑</a><a href="#download">下载输入法</a><a href="internal.html" class="portal-link">研发入口</a></footer>
 <dialog aria-labelledby="title"><div class="row"><strong id="title"></strong><button class="icon" aria-label="关闭">×</button></div>
  <img alt="" hidden><video hidden controls playsinline preload="none"></video>
+ <div id="controls" hidden>
+  <p id="caption"></p>
+  <div class="row"><button id="prev">← 上一个</button><span id="position"></span><button id="next">下一个 →</button></div>
+  <a hidden id="failed">未能播放，打开视频文件</a>
+ </div>
 </dialog>
   <script>
     (function () {
@@ -812,17 +902,35 @@ td:nth-child(2){color:var(--accent);font-weight:650}
       const dialog = document.querySelector('dialog');
       const image = dialog.querySelector('img');
       const video = dialog.querySelector('video');
-      function show(movie) {
-        image.hidden = movie;
-        video.hidden = !movie;
-        byId('title').textContent = movie ? '教师精灵输入法演示' : shot.alt;
-        if (movie) video.src = 'media/demo.mp4';
-        else image.src = shot.src;
-        dialog.showModal();
-        if (movie) video.play().catch(() => {});
+      const clips = all('.clip');
+      let playing = 0;
+      function preview(index) {
+        const clip = clips[index];
+        image.hidden = !!clip;
+        byId('controls').hidden = video.hidden = !clip;
+        byId('failed').hidden = true;
+        byId('title').textContent = clip ? clip.querySelector('strong').textContent : shot.alt;
+        if (clip) {
+          playing = index;
+          byId('caption').textContent = clip.querySelector('.how').textContent;
+          byId('position').textContent = (index + 1) + ' / ' + clips.length;
+          video.poster = clip.querySelector('img').src;
+          video.src = byId('failed').href = clip.dataset.file + '?v=20261213';
+        } else image.src = shot.src;
+        if (!dialog.open) dialog.showModal();
+        if (clip) video.play().catch(() => {});
       }
-      all('.demo-link').forEach(b => b.onclick = () => show(true));
-      document.querySelector('.shot-card').onclick = () => show(false);
+      clips.forEach((clip, i) => clip.onclick = () => preview(i));
+      all('.demo-link').forEach(b => b.onclick = () => {
+        const start = ['demo', 'program', 'math'][current];
+        preview(clips.findIndex(c => c.dataset.file === 'media/' + start + '.mp4'));
+      });
+      video.onerror = () => {
+        if (video.hasAttribute('src')) byId('failed').hidden = false;
+      };
+      byId('prev').onclick = () => preview((playing + clips.length - 1) % clips.length);
+      byId('next').onclick = () => preview((playing + 1) % clips.length);
+      document.querySelector('.shot-card').onclick = () => preview(-1);
       dialog.querySelector('button').onclick = () => dialog.close();
       dialog.onclose = () => {
         video.pause();
