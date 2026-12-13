@@ -397,14 +397,17 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 <tr><td>合计 4,000</td><td>55.1%</td><td>65.4%</td><td>71.7%</td></tr>
 </tbody></table></details></div>
  <details id="mixed"><summary>响应速度、长句标点和中英混输怎么测？</summary>
- <p>在同一台 Android 模拟器上，每轮连续按键 44 次，取三轮 P95 的中位数。P95 表示约 95% 的采样耗时不超过该值。输入与布局只是渲染的一部分。</p>
- <div class="scroll"><table><thead><tr><th scope="col">26键</th><th scope="col">输入与布局</th><th scope="col">整帧</th><th scope="col">系统卡顿帧</th></tr></thead>
-<tbody><tr><td>教师精灵</td><td>0.811 ms</td><td>16.853 ms</td><td>3 / 130</td></tr>
-<tr><td>豆包联网 1.5.6</td><td>4.294 ms</td><td>66.732 ms</td><td>62 / 139</td></tr>
+ <p>同一台 Android 模拟器，每个版本连续按键 44 次，记录一轮。P95 表示约 95% 的采样耗时不超过该值。输入与布局只是渲染的一部分。</p>
+ <div class="scroll"><table><thead><tr><th scope="col">26键</th><th scope="col">输入与布局 P95</th><th scope="col">整帧 P95</th><th scope="col">系统卡顿帧</th></tr></thead>
+<tbody><tr><td>教师精灵 B171</td><td>0.827 ms</td><td>16.789 ms</td><td>1 / 39</td></tr>
+<tr><td>教师精灵 B170</td><td>1.251 ms</td><td>16.831 ms</td><td>1 / 40</td></tr>
+<tr><td>教师精灵 B169</td><td>0.816 ms</td><td>16.879 ms</td><td>1 / 38</td></tr>
+<tr><td>教师精灵 B168</td><td>0.815 ms</td><td>25.521 ms</td><td>3 / 47</td></tr>
+<tr><td>豆包联网 1.5.6</td><td>3.166 ms</td><td>78.132 ms</td><td>19 / 46</td></tr>
 </tbody></table></div>
- <p class="note">长句连续输入两轮，每轮 516 次触屏，包含 24 个逗号、12 个句号。两轮正文和标点都与预期一致，系统记录 702 帧中有 10 帧卡顿。</p>
+ <p class="note">B171 长句连续输入 516 次触屏，含 24 个逗号、12 个句号。正文和标点均与预期一致，系统记录 355 帧中有 6 帧卡顿。</p>
  <p class="note">另测 60 句中英混合键盘输入，首选命中 56 句，前三命中 59 句。小样本专项测试不计入上方总数，也不代表语音识别效果。</p></details>
- <p class="note">2026 年 12 月 13 日 · Android v1.15.0 B170 模拟器离线回放。首选要求第一个候选与目标全文相同。结果受题目比例、设备和个人词库影响，其他平台与真机体验可能不同。</p>
+ <p class="note">2026 年 12 月 13 日 · Android v1.15.0 B171 模拟器离线回放。首选要求第一个候选与目标全文相同。结果受题目比例、设备和个人词库影响，其他平台与真机体验可能不同。</p>
 </section><section class="wrap block videos" id="showcase">
  <div class="section-title">功能实录 · Android</div>
  <h2>看一句话怎么打出来</h2>
@@ -501,6 +504,9 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 </div></div></section><section class="wrap block" aria-labelledby="changes">
  <div class="section-title"><span class="pill" id="changelog-ver-pill">v1.15.0</span><span id="date-pill">2026-12-13</span></div>
  <h2 id="changes">更新记录</h2><div class="log-list">
+        <div class="log-item"><strong>测试好多端。</strong>在 PC、Pad、Android 等平台名后输入 <code>duan</code>，优先显示“端”。输入“一段话”时仍能选择“段”。</div>
+        <div class="log-item"><strong>语音输入。</strong>Android B171 和 iOS B138 在补识前检查环境声，减少没说话却出现文字的情况。iOS 停止收音后会保留最后一句字幕，直到最终结果返回。</div>
+        <div class="log-item"><strong>iPhone 和 iPad 中英切换。</strong>iOS B138 修复了反复切换后旧键盘持续占用内存的问题。测试版以 TestFlight 实际开放的版本为准。</div>
         <div class="log-item"><strong>时间和命令选词。</strong>数字后打 dianjian，优先推荐“点见”。在 pip、Git 等工具名后打 mingling，优先推荐“命令”。候选排序会受可读取的前文和自定义词影响。</div>
         <div class="log-item"><strong>英文联想。</strong>在英文键盘输入 <code>Mobile</code> 再按空格，可以接着选 <code>phone</code> 或 <code>app</code>。切回中文后，仍可使用学过的中英搭配。</div>
         <div class="log-item"><strong>直接输入拼音。</strong>在手机或平板中文键盘输入 <code>nihao</code>，点右下角 ↵ 只上屏字母，不会发送。要输入“你好”，仍可点候选或按空格。</div>
