@@ -432,8 +432,8 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
    <strong>输错 PDG，退一个字母改成 PDF</strong><span class="how">「明天发PDF给Alice。」演示一次故意输错。按退格删掉 G，再按 Shift 和 F。切回中文继续写，前面的内容保留。本次 36 次点按。</span>
   </button>
   <button class="clip" data-file="media/split.mp4" aria-label="播放分段选词，接着打剩下的拼音">
-   <span class="poster"><img loading="lazy" src="media/split.webp" alt=""><span>▶　11 秒</span></span>
-   <strong>分段选词，接着打剩下的拼音</strong><span class="how">先选「测试」，再点「好多」。此时只剩 duan，候选栏继续显示。选完「段」，整句就留在输入框里。</span>
+   <span class="poster"><img loading="lazy" src="media/split.webp?v=20261213d" alt=""><span>▶　15 秒</span></span>
+   <strong>分段选词，接着打剩下的拼音</strong><span class="how">输入 ceshihaoduoduan，先选「测试」，再点「好多」。剩下 duan 时点第二个候选「端」，上屏「测试好多端」。</span>
   </button>
   <button class="clip" data-file="media/comma.mp4" aria-label="播放一句话和逗号一起输入">
    <span class="poster"><img loading="lazy" src="media/comma.webp" alt=""><span>▶　11 秒</span></span>
@@ -939,7 +939,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
           byId('caption').textContent = clip.querySelector('.how').innerText;
           byId('position').textContent = (index + 1) + ' / ' + clips.length;
           video.poster = clip.querySelector('img').src;
-          video.src = byId('failed').href = clip.dataset.file + '?v=20261213c';
+          video.src = byId('failed').href = clip.dataset.file + '?v=20261213d';
         } else image.src = shot.src;
         if (!dialog.open) dialog.showModal();
         if (clip) video.play().catch(() => {});
