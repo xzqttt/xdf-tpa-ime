@@ -288,23 +288,23 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 <button class="os-tab" data-os="macos" aria-pressed="false"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M3 3h18a2 2 0 0 1 2 2v12H1V5a2 2 0 0 1 2-2Zm0 2v10h18V5ZM0 19h24v2H0Z"/></svg>macOS</button>
 </div>
    <div class="os-panel" id="panel-android">
-  <div class="action"><button class="btn-primary" id="turbo-btn">极速下载 Android 版</button><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看演示</button></div>
+  <div class="action"><button class="btn-primary" id="turbo-btn">极速下载 Android 版</button><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
   <p class="os-meta"><span id="apk-ver-meta">v1.15.0</span> · <span id="apk-size">141.6</span> MB · Android 8.0 及以上</p>
 </div>
 <div class="os-panel" id="panel-ios">
-  <div class="action"><a class="btn-primary" id="ios-btn" href="https://testflight.apple.com/join/kjApRMhK" target="_blank" rel="noopener noreferrer">通过 TestFlight 安装</a><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看演示</button></div>
+  <div class="action"><a class="btn-primary" id="ios-btn" href="https://testflight.apple.com/join/kjApRMhK" target="_blank" rel="noopener noreferrer">通过 TestFlight 安装</a><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
   <p class="os-meta"><span id="ios-ver-meta">v1.15.0</span> · iPhone 与 iPad · iOS 15 及以上</p>
 </div>
 <div class="os-panel" id="panel-harmony">
-  <div class="action"><a class="btn-primary" id="harmony-btn" href="https://appgallery.huawei.com/link/invite-test-wap?taskId=93a8f61488f6664b38a57f877c0eef36&amp;invitationCode=6dkgwOHLMqx" target="_blank" rel="noopener noreferrer">加入鸿蒙公测</a><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看演示</button></div>
+  <div class="action"><a class="btn-primary" id="harmony-btn" href="https://appgallery.huawei.com/link/invite-test-wap?taskId=93a8f61488f6664b38a57f877c0eef36&amp;invitationCode=6dkgwOHLMqx" target="_blank" rel="noopener noreferrer">加入鸿蒙公测</a><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
   <p class="os-meta"><span id="harmony-ver-meta">v1.15.0</span> · HarmonyOS NEXT · 旧系统请选 Android 版</p>
 </div>
 <div class="os-panel" id="panel-windows">
-  <div class="action"><button class="btn-primary" id="windows-btn">极速下载 Windows 版</button><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看演示</button></div>
+  <div class="action"><button class="btn-primary" id="windows-btn">极速下载 Windows 版</button><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
   <p class="os-meta"><span id="windows-ver-meta">v1.15.0</span> · <span id="windows-size">113.3</span> MB · Windows 10 / 11 · x64 · 需管理员权限</p>
 </div>
 <div class="os-panel" id="panel-macos">
-  <div class="action"><button class="btn-primary" id="macos-btn">极速下载 macOS 版</button><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看演示</button></div>
+  <div class="action"><button class="btn-primary" id="macos-btn">极速下载 macOS 版</button><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
   <p class="os-meta"><span id="macos-ver-meta">v1.15.0</span> · <span id="macos-size">123.5</span> MB · macOS 13 及以上</p>
 </div>
 
@@ -404,20 +404,32 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 </tbody></table></div>
  <p class="note">长句连续输入两轮，每轮 516 次触屏，包含 24 个逗号、12 个句号。两轮正文和标点都与预期一致，系统记录 702 帧中有 10 帧卡顿。</p>
  <p class="note">另测 60 句中英混合键盘输入，首选命中 56 句，前三命中 59 句。小样本专项测试不计入上方总数，也不代表语音识别效果。</p></details>
- <p class="note">2026 年 12 月 13 日 · Android v1.15.0 B169 模拟器离线回放。首选要求第一个候选与目标全文相同。结果受题目比例、设备和个人词库影响，其他平台与真机体验可能不同。</p>
+ <p class="note">2026 年 12 月 13 日 · Android v1.15.0 B170 模拟器离线回放。首选要求第一个候选与目标全文相同。结果受题目比例、设备和个人词库影响，其他平台与真机体验可能不同。</p>
 </section><section class="wrap block videos" id="showcase">
  <div class="section-title">功能实录 · Android</div>
- <h2>一个操作，一段实录</h2>
- <p class="note">用模拟器录下实际操作，键盘上方是测试输入框。视频无声，点开才加载。</p>
+ <h2>看一句话怎么打出来</h2>
+ <p class="note">Android 模拟器实录，键盘上方是测试输入框。按键由脚本逐次点击，包含切换和选词，播放时长不代表真人打字速度。视频静音，点开才加载。</p>
  <div class="clips">
   <button class="clip dictation" data-file="media/speech.mp4" aria-label="播放离线语音输入实录">
    <span class="poster"><img loading="lazy" src="media/speech.webp" alt=""><span>▶　12 秒</span></span>
    <strong>离线语音 · 说到哪儿，看到哪儿</strong>
    <span class="how">点麦克风，说出「明天下午三点，我们在学校门口见」。先看面板里的文字逐步出现，再看停顿后整句自动填入。<small>本次用合成普通话送入虚拟麦克风，录屏静音。仅演示操作流程。</small></span>
   </button>
-  <button class="clip" data-file="media/demo.mp4" aria-label="播放点候选，汉字直接上屏">
-   <span class="poster"><img loading="lazy" src="media/demo.webp" alt=""><span>▶　6 秒</span></span>
-   <strong>点候选，汉字直接上屏</strong><span class="how">输入 nihao，点候选「你好」。上方的拼音变成汉字，候选栏随即收起，公式、语音等工具重新出现。</span>
+  <button class="clip" data-file="media/demo.mp4" aria-label="播放从 iPhone、PDF 打到见面时间">
+   <span class="poster"><img loading="lazy" src="media/demo.webp?v=mix170" alt=""><span>▶　16 秒</span></span>
+   <strong>从 iPhone、PDF 打到见面时间</strong><span class="how">「请用iPhone打开PDF，下午3点见。」切到英文，只把 iPhone 的 P 大写。输完 PDF 切回中文按逗号。数字键盘打 3，连打 dianjian，按句号一起上屏。本次 51 次点按。</span>
+  </button>
+  <button class="clip" data-file="media/github.mp4" aria-label="播放GitHub 里有两个大写字母">
+   <span class="poster"><img loading="lazy" src="media/github.webp?v=mix170" alt=""><span>▶　14 秒</span></span>
+   <strong>GitHub 里有两个大写字母</strong><span class="how">「请看GitHub上的API文档。」输入 G 和 H 前分别按一次 Shift。切回中文打「上的」，再切到英文逐个大写输入 API。本次 42 次点按。</span>
+  </button>
+  <button class="clip" data-file="media/lesson.mp4" aria-label="播放章节、课件和英文人名放在一句里">
+   <span class="poster"><img loading="lazy" src="media/lesson.webp?v=mix170" alt=""><span>▶　16 秒</span></span>
+   <strong>章节、课件和英文人名放在一句里</strong><span class="how">「请把Unit 3的PPT发给Alice。」Unit 后按空格，切到数字键盘打 3。PPT 全大写，Alice 只大写首字母。本次 44 次点按。</span>
+  </button>
+  <button class="clip" data-file="media/repair.mp4" aria-label="播放输错 PDG，退一个字母改成 PDF">
+   <span class="poster"><img loading="lazy" src="media/repair.webp?v=mix170" alt=""><span>▶　13 秒</span></span>
+   <strong>输错 PDG，退一个字母改成 PDF</strong><span class="how">「明天发PDF给Alice。」演示一次故意输错。按退格删掉 G，再按 Shift 和 F。切回中文继续写，前面的内容保留。本次 36 次点按。</span>
   </button>
   <button class="clip" data-file="media/split.mp4" aria-label="播放分段选词，接着打剩下的拼音">
    <span class="poster"><img loading="lazy" src="media/split.webp" alt=""><span>▶　11 秒</span></span>
@@ -427,21 +439,21 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
    <span class="poster"><img loading="lazy" src="media/comma.webp" alt=""><span>▶　11 秒</span></span>
    <strong>一句话和逗号一起输入</strong><span class="how">连打「明天晚上一起吃饭」的拼音，确认首选正确后直接按逗号，句子和中文逗号一起上屏，省一次选词。</span>
   </button>
-  <button class="clip" data-file="media/raw.mp4" aria-label="播放按回车，保留原拼音">
-   <span class="poster"><img loading="lazy" src="media/raw.webp" alt=""><span>▶　6 秒</span></span>
-   <strong>按回车，保留原拼音</strong><span class="how">同样输入 nihao，改点右下角的回车箭头。字母会留在输入框，这一次不会发送消息。</span>
+  <button class="clip" data-file="media/raw.mp4" aria-label="播放在中文键盘上原样输入 pip">
+   <span class="poster"><img loading="lazy" src="media/raw.webp?v=mix170" alt=""><span>▶　12 秒</span></span>
+   <strong>在中文键盘上原样输入 pip</strong><span class="how">「请看Python的pip命令。」切到英文输入 Python，再切回中文。打完 pip 按回车箭头保留字母，接着打 mingling，按句号确认。本次 33 次点按。</span>
   </button>
-  <button class="clip" data-file="media/t9.mp4" aria-label="播放换到九键，打一声招呼">
-   <span class="poster"><img loading="lazy" src="media/t9.webp" alt=""><span>▶　10 秒</span></span>
-   <strong>换到九键，打一声招呼</strong><span class="how">打开左上角菜单，点「切九键」。依次点 6、4、4、2、6，选「你好」。想换回来，再打开同一菜单。</span>
+  <button class="clip" data-file="media/t9.mp4" aria-label="播放九键连打「明天下午三点」">
+   <span class="poster"><img loading="lazy" src="media/t9.webp?v=mix170" alt=""><span>▶　11 秒</span></span>
+   <strong>九键连打「明天下午三点」</strong><span class="how">打开左上角菜单，切到九键。连打六个字的拼音，中途不选词。点首选「明天下午三点」，候选栏随即收起。</span>
   </button>
   <button class="clip" data-file="media/readings.mp4" aria-label="播放分清「及时」和「其实」">
    <span class="poster"><img loading="lazy" src="media/readings.webp" alt=""><span>▶　10 秒</span></span>
    <strong>分清「及时」和「其实」</strong><span class="how">试着分别输入 jishi 和 qishi。这次实录里首选依次是「及时」「其实」。个人词库和上文可能影响排序。</span>
   </button>
-  <button class="clip" data-file="media/mixed.mp4" aria-label="播放一句话里切换中英文">
-   <span class="poster"><img loading="lazy" src="media/mixed.webp" alt=""><span>▶　12 秒</span></span>
-   <strong>一句话里切换中英文</strong><span class="how">先用拼音打出「明天」，切到英文输入 ok，再切回中文打「吗」。英文字母直接保留，不用另外复制。</span>
+  <button class="clip" data-file="media/mixed.mp4" aria-label="播放分两次打「点见」">
+   <span class="poster"><img loading="lazy" src="media/mixed.webp?v=mix170" alt=""><span>▶　9 秒</span></span>
+   <strong>分两次打「点见」</strong><span class="how">「明天10点见。」用数字键盘打 10，再打 dian，按空格确认「点」。继续打 jian，按句号让「见」和标点一起上屏。本次 23 次点按。</span>
   </button>
   <button class="clip" data-file="media/english.mp4" aria-label="播放英文单词可以接着选">
    <span class="poster"><img loading="lazy" src="media/english.webp" alt=""><span>▶　8 秒</span></span>
@@ -489,6 +501,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 </div></div></section><section class="wrap block" aria-labelledby="changes">
  <div class="section-title"><span class="pill" id="changelog-ver-pill">v1.15.0</span><span id="date-pill">2026-12-13</span></div>
  <h2 id="changes">更新记录</h2><div class="log-list">
+        <div class="log-item"><strong>时间和命令选词。</strong>数字后打 dianjian，优先推荐“点见”。在 pip、Git 等工具名后打 mingling，优先推荐“命令”。候选排序会受可读取的前文和自定义词影响。</div>
         <div class="log-item"><strong>英文联想。</strong>在英文键盘输入 <code>Mobile</code> 再按空格，可以接着选 <code>phone</code> 或 <code>app</code>。切回中文后，仍可使用学过的中英搭配。</div>
         <div class="log-item"><strong>直接输入拼音。</strong>在手机或平板中文键盘输入 <code>nihao</code>，点右下角 ↵ 只上屏字母，不会发送。要输入“你好”，仍可点候选或按空格。</div>
         <div class="log-item"><strong>多音字按词学习。</strong>没有上下文和个人偏好时，输入 <code>jishi</code> 首选“及时”，<code>qishi</code> 首选“其实”。自定义姓名可以保留不同读音。</div>
@@ -845,7 +858,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
         all('.results').forEach((el, j) => el.hidden = i !== j);
       });
       const examples = [
-        ['下班一起去吃', "huo'guo", '火锅','火','活','或','过','聊天示例 · 断网也能打拼音。想直接输入 nihao？在手机上按回车箭头，字母原样上屏。'],
+        ['下班一起去吃', "huo'guo", '火锅','火','活','或','过','聊天示例 · 点「看实录」，看一句话里怎么输入 iPhone、PDF、数字和中文标点。'],
         ['git status', 'Terminal · EN', '/', '_', '-', '~', '|','终端示例 · 在支持的开发工具中自动切英文，首字母保持小写。桌面端智能模式下，敲 / 直接写路径。'],
         ['本周六上午安排了', "shi'ting'ke",'试听课','试听','视听','试','是','排课示例 · 课程名和教学用语可直接选。把常发的调课通知存进常用语，下次只改时间和地点。']
       ];
@@ -926,14 +939,14 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
           byId('caption').textContent = clip.querySelector('.how').innerText;
           byId('position').textContent = (index + 1) + ' / ' + clips.length;
           video.poster = clip.querySelector('img').src;
-          video.src = byId('failed').href = clip.dataset.file + '?v=20261213';
+          video.src = byId('failed').href = clip.dataset.file + '?v=20261213c';
         } else image.src = shot.src;
         if (!dialog.open) dialog.showModal();
         if (clip) video.play().catch(() => {});
       }
       clips.forEach((clip, i) => clip.onclick = () => preview(i));
       all('.demo-link').forEach(b => b.onclick = () => {
-        const start = ['demo', 'program', 'math'][current];
+        const start = ['demo', 'github', 'lesson'][current];
         preview(clips.findIndex(c => c.dataset.file === 'media/' + start + '.mp4'));
       });
       video.onerror = () => {
