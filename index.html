@@ -229,6 +229,16 @@ td:nth-child(2){color:var(--accent);font-weight:650}
 @media(max-width:767px){.share{margin-right:0}#notice{right:-70px}.tools{gap:4px}}
 @media(max-width:370px){.brand{font-size:15px;gap:4px}.brand img{width:27px;height:27px}.tools{gap:0}.tools .icon{background:transparent;border:0}}
 .videos{padding-top:36px}
+.pc-clips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px;margin:28px 0 56px}
+.pc-clips .poster img{aspect-ratio:36/25;object-fit:contain}
+#pc-demo,#mobile-demo{scroll-margin-top:100px}
+#pc-demo + h2{text-wrap:balance}
+#pc-demo a{color:var(--accent);margin-left:auto;font-size:14px}
+@media(max-width:620px){
+ .pc-clips{grid-template-columns:1fr;margin:20px 0 40px}
+ .pc-clips .clip{display:flex;padding:0;border:none}
+ .pc-clips .poster{width:100%}
+}
 .clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 28px;margin-top:32px}
 .clip{display:flex;flex-direction:column;gap:8px;align-items:stretch;text-align:left;border-radius:18px}
 .clip strong{font-size:20px;margin-top:6px;line-height:1.45}
@@ -329,7 +339,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
   <p class="os-meta"><span id="harmony-ver-meta">v1.16.0</span> · HarmonyOS NEXT · 旧系统请选 Android 版</p>
 </div>
 <div class="os-panel" id="panel-windows">
-  <div class="action"><button class="btn-primary" id="windows-btn">极速下载 Windows 版</button><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
+  <div class="action"><button class="btn-primary" id="windows-btn">极速下载 Windows 版</button><button class="demo-link" aria-label="看电脑实录（macOS 录制）"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
   <p class="os-meta"><span id="windows-ver-meta">v1.16.0</span> · <span id="windows-size">113.3</span> MB · Windows 10 / 11 · x64 · 需管理员权限</p>
 </div>
 <div class="os-panel" id="panel-macos">
@@ -442,9 +452,25 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
  <p class="note">另测 60 句中英混合键盘输入，首选命中 56 句，前三命中 59 句。小样本专项测试不计入上方总数，也不代表语音识别效果。</p></details>
  <p class="note">2026 年 12 月 14 日 · Android v1.15.0 B174 模拟器离线回放。首选要求第一个候选与目标全文相同。结果受题目比例、设备和个人词库影响，其他平台与真机体验可能不同。</p>
 </section><section class="wrap block videos" id="showcase">
- <div class="section-title">功能实录 · Android</div>
+ <div class="section-title" id="pc-demo">电脑实录 · macOS<a href="#mobile-demo">看手机实录 ↓</a></div>
+ <h2>Command Palette <span style="white-space:nowrap">快捷命令面板</span></h2>
+ <p class="note">在输入框里按 ⌥ /（Option + 斜杠）打开面板。输入命令，用方向键选择，回车填入，确认后再发送。</p>
+ <p class="note">以下为 macOS 输入法在测试输入框中的实录，脚本逐键操作。右上角显示按键，视频静音，点开才加载。</p>
+ <div class="pc-clips">
+  <button class="clip" data-file="media/pc-campus.mp4" aria-label="播放 macOS 命令面板拼音查校区实录">
+   <span class="poster"><img loading="lazy" src="media/pc-campus.webp" alt=""><span>▶　13 秒</span></span>
+   <strong>用拼音找校区，回车填入地址</strong>
+   <span class="how">macOS · 按 ⌥ / 打开面板，输入 xq，按空格，再打 haidian。看到「海淀」的校区列表后，按 ↓ 选中清河校区，回车填入完整地址。地址以校区最新通知为准。</span>
+  </button>
+  <button class="clip" data-file="media/pc-weekend.mp4" aria-label="播放 macOS 短码展开周末日期实录">
+   <span class="poster"><img loading="lazy" src="media/pc-weekend.webp" alt=""><span>▶　11 秒</span></span>
+   <strong>约周末，自动填好周六和周日的日期</strong>
+   <span class="how">macOS · 按 ⌥ / 打开面板，输入 dm。按 ↓ 移到「短码 zm」，预览本周末的日期，回车填入两天的具体日期。视频显示的是录制当周。</span>
+  </button>
+ </div>
+ <div class="section-title" id="mobile-demo">功能实录 · Android</div>
  <h2>看一句话怎么打出来</h2>
- <p class="note">Android 模拟器实录，键盘上方是测试输入框。按键由脚本逐次点击，包含切换和选词，播放时长不代表真人打字速度。视频静音，点开才加载。</p>
+ <p class="note" id="android-recording-note">Android 模拟器实录，键盘上方是测试输入框。按键由脚本逐次点击，包含切换和选词，播放时长不代表真人打字速度。视频静音，点开才加载。</p>
  <div class="clips">
   <button class="clip dictation" data-file="media/speech.mp4" aria-label="播放离线语音输入实录">
    <span class="poster"><img loading="lazy" src="media/speech.webp" alt=""><span>▶　12 秒</span></span>
@@ -1008,7 +1034,8 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
       }
       clips.forEach((clip, i) => clip.onclick = () => preview(i));
       all('.demo-link').forEach(b => b.onclick = () => {
-        const start = ['demo', 'github', 'lesson'][current];
+        const desktop = b.closest('#panel-macos, #panel-windows');
+        const start = desktop ? 'pc-campus' : ['demo', 'github', 'lesson'][current];
         preview(clips.findIndex(c => c.dataset.file === 'media/' + start + '.mp4'));
       });
       video.onerror = () => {
