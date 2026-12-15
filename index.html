@@ -258,36 +258,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
  .dictation{grid-column:1/-1;display:grid;grid-template-columns:32% 1fr;gap:12px 6%;padding:26px;background:var(--paper);align-items:center}
  .dictation .poster{grid-row:1/3}.dictation strong{align-self:end;font-size:clamp(20px,2.2vw,32px)}.dictation .how{align-self:start;max-width:34em;font-size:16px}
 }
-
-.scan-launch,.scan-open{display:flex;align-items:center;color:var(--accent);font-weight:600}
-.scan-launch{gap:6px;font-size:15px}
-.scan-launch svg{width:18px;height:18px}
-.scan-open{gap:18px;margin-top:14px;text-align:left;max-width:100%}
-.scan-open img{width:94px;background:white;border-radius:9px;box-shadow:0 0 0 1px var(--line)}
-.scan-open small{display:block;color:var(--soft);font-size:13px;font-weight:500;margin-top:4px}
-.scan-open .scan-code{font-size:13px;text-align:center;color:var(--ink);line-height:1.9}
-.scan-open:hover,.scan-launch:hover{text-decoration:underline}
-#scan-sheet{margin:auto;width:min(94vw,960px);padding:clamp(14px,3vw,32px)}
-#scan-sheet .row{margin:0 0 18px;font-size:clamp(18px,2vw,24px)}
-.scan-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,32px);text-align:center}
-.scan-pair a{display:grid;justify-items:center;align-content:start;gap:6px;color:var(--ink)}
-.scan-pair img{width:min(100%,58vh);width:min(100%,58dvh);height:auto;background:white;box-shadow:0 0 0 1px var(--line)}
-.scan-pair strong{font-size:clamp(17px,2vw,26px);margin-top:6px}
-.scan-pair span{color:var(--soft);font-size:clamp(13px,1.5vw,17px)}
-@media(min-width:768px) and (max-height:800px){
- .bar{height:72px}.hero{padding-top:22px;padding-bottom:30px}
- h1{font-size:clamp(52px,5vw,64px);margin:14px 0 16px}
- .dl-box{margin-top:18px}.dl-box .os-tabs{margin-bottom:14px}
-}
-@media(max-width:1040px){.scan-launch{font-size:14px}nav{gap:14px}.tools{gap:16px}}
-@media(min-width:768px) and (max-width:920px){.scan-launch svg{display:none}.bar .brand{font-size:17px}.tools,nav{gap:11px}nav a{font-size:14px}}
-@media(max-width:767px){
- .tools{gap:10px}.scan-open .scan-code,.scan-open small{display:none}
- .scan-open{margin:0;min-height:44px;font-size:14px}
- .scan-pair{grid-template-columns:1fr;gap:20px}
- .scan-pair img{width:min(65vw,248px);max-height:none}.scan-launch{padding:10px 26px}
-}
-</style>
+  </style>
 </head>
 <body id="top">
 <div id="wechat-tip" class="wechat-tip">请点微信右上角「···」，选择「在浏览器中打开」后下载。</div>
@@ -296,7 +267,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
  <header class="wrap bar row">
   <a class="brand" href="#top"><img src="media/logo.webp" alt="" width="40" height="40">教师精灵输入法</a>
   <div class="tools">
-   <nav id="navigation" aria-label="导航"><a href="#download">下载</a><button class="scan-launch" aria-haspopup="dialog" aria-controls="scan-sheet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v3m-7 4h3m4-1v1"/></svg>扫码安装</button><a href="#results">实测数据</a><a href="#showcase">功能演示</a><a href="#install">安装指南</a><a href="#changes">更新记录</a></nav>
+   <nav id="navigation" aria-label="导航"><a href="#download">下载</a><a href="#results">实测数据</a><a href="#showcase">功能演示</a><a href="#install">安装指南</a><a href="#changes">更新记录</a></nav>
    <div class="share">
     <button class="icon" id="share" aria-label="复制当前场景链接" title="复制当前场景链接"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M6 10H4v11h16V10h-2"/></svg></button>
     <div id="notice" role="status" hidden><span></span><input readonly aria-label="分享链接" hidden></div>
@@ -338,11 +309,6 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 </div>
 
    <div class="progress-wrap" id="progress-wrap" role="status"><div class="progress-bar-bg"><div class="progress-bar-fill" id="progress-fill"></div></div><div class="progress-text" id="progress-text"></div></div>
-   <button class="scan-open" aria-haspopup="dialog" aria-controls="scan-sheet" aria-label="放大 Android 和 iOS 安装二维码">
-    <span class="scan-code"><img src="media/install-android.png" width="94" height="94" alt="">Android</span>
-    <span class="scan-code"><img src="media/install-ios.png" width="94" height="94" alt="">iOS</span>
-    <span>手机扫码安装<small>点击放大二维码 ↗</small></span>
-   </button>
    </div>
   </div>
   <div class="stage" aria-label="键盘示例">
@@ -634,13 +600,6 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
   <a hidden id="failed">未能播放，打开视频文件</a>
  </div>
 </dialog>
-<dialog id="scan-sheet" aria-labelledby="scan-heading">
- <div class="row"><strong id="scan-heading">扫码安装教师精灵输入法</strong><button type="button" class="icon" aria-label="关闭二维码" autofocus>×</button></div>
- <div class="scan-pair">
-  <a href="?os=android#download"><img src="media/install-android.png" alt="Android 安装二维码"><strong>Android 安卓</strong><span>扫码后点「极速下载 Android 版」</span></a>
-  <a href="https://testflight.apple.com/join/kjApRMhK" target="_blank" rel="noopener noreferrer"><img src="media/install-ios.png" alt="iOS 安装二维码"><strong>iPhone / iPad</strong><span>扫码后通过 TestFlight 安装</span></a>
- </div>
-</dialog>
   <script>
     (function () {
       if (/MicroMessenger/i.test(navigator.userAgent)) {
@@ -881,8 +840,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
       }
       osTabs.forEach(t => t.onclick = () => selectOs(t.dataset.os));
       const ua = navigator.userAgent;
-      if (new URLSearchParams(location.search).get('os') === 'android') selectOs('android');
-      else if (/OpenHarmony|HarmonyOS/i.test(ua) && !/Android/i.test(ua)) selectOs('harmony');
+      if (/OpenHarmony|HarmonyOS/i.test(ua) && !/Android/i.test(ua)) selectOs('harmony');
       else if (/Android/i.test(ua)) selectOs('android');
       else if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) selectOs('ios');
       else if (/Windows/i.test(ua)) selectOs('windows');
@@ -974,18 +932,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
         shot.src = b.dataset.src;
         shot.alt = b.querySelector('strong').textContent;
       });
-      const scanSheet = byId('scan-sheet');
-      all('[aria-controls="scan-sheet"]').forEach(button => button.onclick = () => {
-        menu(false);
-        scanSheet.showModal();
-      });
-      scanSheet.querySelector('button').onclick = () => scanSheet.close();
-      scanSheet.onclick = e => {
-        if (e.target !== scanSheet) return;
-        const box = scanSheet.getBoundingClientRect();
-        if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) scanSheet.close();
-      };
-      const dialog = document.querySelector('dialog[aria-labelledby="title"]');
+      const dialog = document.querySelector('dialog');
       const image = dialog.querySelector('img');
       const video = dialog.querySelector('video');
       const clips = all('.clip');
