@@ -1,75 +1,75 @@
 {
   "name": "教师精灵输入法",
   "version": "1.16.0",
-  "version_code": 184,
+  "version_code": 185,
   "macos_build": 138,
   "ios_build": 148,
   "harmony_version_code": 113,
   "windows_build": 148,
-  "updated_at": "2026-12-17 07:34:18 +0800",
+  "updated_at": "2026-12-17 09:12:34 +0800",
   "apk": {
     "filename": "教师精灵输入法-1.16.0.apk",
     "asset_name": "teacher-sprite-ime-1.16.0.apk",
     "bytes": 148602478,
     "mib": 141.72,
-    "sha256": "36f2c6366113b65bff06a356beaf1c473e4cbd887b736220cd1beb660afdca80",
+    "sha256": "9dca1c275a7e19281fe1e1323e99dbe743769442f199900a02ddc6963319c462",
     "tos_url": "",
     "tos_cdn": true,
     "github_url": "https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghfast": "https://ghfast.top/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghproxy": "https://gh-proxy.com/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
-    "release_title": "五套手机键盘一比一精度对齐、九宫格语境重排与 ChoiceLM v7.6 升级",
-    "release_notes": "• 升级端侧 ChoiceLM v7.6 对话上下文语言模型并扩展 110 维候选重排特征，增强 26 键无上文高频双字同音词双重共识校验，提升连续打字语境消歧与整句首选命中率。\n• 上线九宫格「有上文 / 无上文」双模型分流精排引擎，针对有上文语境消歧与无上文高频首词分别优化重排权重并扩展无上文重排深度，显著提升九宫格日常对话、家校沟通及多体裁首选与前三命中率。\n• 全面完成搜狗、微信、百度、讯飞、豆包 5 套手机键盘一比一视觉与交互精细校准：对齐深浅色全键/九键/英文/数字/符号/表情面板的物理高度、按键字号字重边界与底排功能键，统一五套英文长按字符与滑选提交（含微信英文声调滑选与豆包长按浮窗），支持微信/豆包数字行连续输入与算式计算、共享符号分类横滑展开及九键手动分词完整候选保位。\n• 新增独立人名查询接口与百度展开候选人名页及单字回退，优化五套九键展开选音栏连续点击、讯飞横向逐音节筛选与表情/符号长按连续退格体验。",
+    "release_title": "默认键盘顶栏图标比例优化与搜狗等布局顶部留白消除",
+    "release_notes": "• 优化默认键盘顶部菜单栏 5 枚功能图标尺寸、矢量描边字重及槽位间距，协调工具栏与下方键帽及右侧教师精灵角标的视觉比例。\n• 消除切换搜狗、微信、百度、讯飞、豆包布局时的顶部额外留白与键盘总高度跳动，保持五套扩展键盘与默认键盘总高及 46dp 顶栏高度一致。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-00.bin",
         "bytes": 15728640,
-        "sha256": "b0f30c4276eb16f655d38e5d678ce4c352386455a9dd6d5bb8b34f3ae44bdfce"
+        "sha256": "7e5d4c0f95a225ff8488dde10d50823ad6c1dca7ba49e4e65d5bd99985e327fc"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-01.bin",
         "bytes": 15728640,
         "sha256": "48786494e65f379cc08a2f783691ed04127314ec348a623ee8d923cb37a48758"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-02.bin",
         "bytes": 15728640,
         "sha256": "334b15cb4329ded96fe6b91f7b65c1c4f29a16e618a7f1f0b3c040ad2ad198ad"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-03.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-03.bin",
         "bytes": 15728640,
         "sha256": "0e15fce0dccf7a991409dad30245e68e82d37c43a1a0fdb36f9fa6006b2e1ce2"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-04.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-04.bin",
         "bytes": 15728640,
         "sha256": "d339467382e032bd551190030070558fa4039ea65e425dfcce80c0fcbd600dc8"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-05.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-05.bin",
         "bytes": 15728640,
         "sha256": "8c6c5f9354e3ea1b5a2b7c9ce3f6f8e791fe5bf3c7b0b51c9bbc72eee8aba420"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-06.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-06.bin",
         "bytes": 15728640,
         "sha256": "81a4054f3d840bff3b4e9b1a552fdb17791257cd15775ce80861e3930c98dbc8"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-07.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-07.bin",
         "bytes": 15728640,
-        "sha256": "927664fa6643eb4122950f69c33501f70b86dafa356279b80519080b3c118420"
+        "sha256": "86bb0aa231d3c2af17e034585f64dd0ff3082154428dbec30a1ae89c5a110728"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-08.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-08.bin",
         "bytes": 15728640,
-        "sha256": "aeb76ee8c9234e5f48fe79a2e6a797abd5d539176296488d8472c58d94142f2d"
+        "sha256": "fc00bdebdf14b50b89f509f58442bf948d596633b0c8adcfc7d705e8907ef2e7"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b184/part-09.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b185/part-09.bin",
         "bytes": 7044718,
-        "sha256": "8021d92b1c63e32ead0570cd40de1d3d8e79b0ac61171b53361d3aede10a5d3d"
+        "sha256": "cef0e65309f126148b658f409f18a25763565699563120ce1da45bd9ede626b2"
       }
     ]
   },
