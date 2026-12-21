@@ -2,11 +2,11 @@
   "name": "教师精灵输入法",
   "version": "1.16.0",
   "version_code": 201,
-  "macos_build": 154,
+  "macos_build": 155,
   "ios_build": 161,
   "harmony_version_code": 127,
   "windows_build": 162,
-  "updated_at": "2026-12-21 15:36:15 +0800",
+  "updated_at": "2026-12-21 16:00:45 +0800",
   "apk": {
     "filename": "教师精灵输入法-1.16.0.apk",
     "asset_name": "teacher-sprite-ime-1.16.0.apk",
@@ -76,57 +76,57 @@
   "platforms": {
     "macos": {
       "filename": "教师精灵输入法-macOS-1.16.0.pkg",
-      "bytes": 122064001,
-      "mib": 116.41,
-      "sha256": "88427841abf348f5d2a611bd840dbebcc3d5d01cffbc64ae4d3717dd5f9647f3",
+      "bytes": 122077061,
+      "mib": 116.42,
+      "sha256": "de7b6501d18d572da712dc1cfdec5147df71a0b3966b71389b2a310c09d8ac39",
       "chunks": [
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-00.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-00.bin",
           "bytes": 15728640,
-          "sha256": "1d519fa3e235c4f2e878bbab2c969de6f71e636aa6f3a82bf1d4250c0a52377b"
+          "sha256": "23eff168aaa49350c3d9b0e0a01c3e87c863e4d32ccef333403493771d68686b"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-01.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-01.bin",
           "bytes": 15728640,
-          "sha256": "5af77f68d6db68704ac6f04028bd74ac8749113fa2c7a7692aca6ba470c69bc4"
+          "sha256": "bc061789daa8208f95befc5ec6936cf2f6072ad9f488044f4d9cb83fbdbdb1a0"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-02.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-02.bin",
           "bytes": 15728640,
-          "sha256": "45c445d0f6a76956dbbb32ffce77525d4797402761208e1aa97a6e9d81908679"
+          "sha256": "cce7a56413540de05bf79a503b69f2542db41a382aac8480d0ad50e6b64440a0"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-03.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-03.bin",
           "bytes": 15728640,
-          "sha256": "4f539b0c271559208a0c1279b17a0f8a5b8292627b5bf5bf92d8db97523da98e"
+          "sha256": "7829905300d230c96910a2bea081d409e1932d70e13207b4e5e524b66b27fa4f"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-04.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-04.bin",
           "bytes": 15728640,
-          "sha256": "a0b6fee5359a641cfd69d3236a5df658678367aa56e2c6f400c9313a536b55b1"
+          "sha256": "064a013fb423ac14474e424f3873b26662adfb1862533747e4d1e93ae52828e2"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-05.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-05.bin",
           "bytes": 15728640,
-          "sha256": "ab0dfc79818af7c768f25a1eaedb8f0ef0f7a06bfaecc1c17440baea220f1cba"
+          "sha256": "2d13c078df29926c123d009f3e7b34dc737cc3f27132d1be282aa74479a2f2d5"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-06.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-06.bin",
           "bytes": 15728640,
-          "sha256": "73346a5d62a63563b5dc2421c734f310896d5a32730d135d5ee11a84cc0b1fa6"
+          "sha256": "d08a559cd506e16dab1c84bd03a1e853a09ff18198b8b627d198b792f6442b68"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m154-w162/macos-88427841-part-07.bin",
-          "bytes": 11963521,
-          "sha256": "d76d56c2d3b0f3b40ff0042a1405ff4f9f628bb1648a150b2098ad58817e0a72"
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m155-w162/macos-de7b6501-part-07.bin",
+          "bytes": 11976581,
+          "sha256": "77b7150fe95de5aff376b56c49c4004a82d100505290d865ca56f21e5b6a1fe7"
         }
       ],
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-macos-1.16.0-88427841.pkg",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-macos-1.16.0-de7b6501.pkg",
       "version": "1.16.0",
-      "build": 154,
-      "build_code": 154,
-      "release_title": "新增新版本主动弹窗一键更新、修复终端/Agent TUI 中文引号快捷键冲突",
-      "release_notes": "• 上线新版本主动更新提示弹窗：后台静默下载并完成三重签名校验后自动弹出一次更新卡片，展示本版亮点并支持点击「立即更新」一键直装，同时将后台检查周期缩短至 2 小时，手动点击菜单「检查更新」就绪后直接弹出安装提示。\n• 修复在 Herdr 等终端与 Agent TUI 窗口中文模式下输入双引号或单引号触发终端快捷键冲突的问题：在终端及 Agent TUI 宿主下中文模式引号自动输出半角 ASCII 配对，普通办公与写作应用仍保留中文弯引号。"
+      "build": 155,
+      "build_code": 155,
+      "release_title": "检查更新新增实时下载进度条（MB / 百分比 / 速率 / 分片）",
+      "release_notes": "• 菜单栏与桌面精灵点击「检查更新」即弹出原生进度窗口，实时展示下载字节进度、百分比、速率、分片序号与验签状态，完成后就地切换为「立即更新」按钮一键直装。\n• 设置页「版本与更新」卡片同步内嵌实时横向进度条与等宽数字进度说明，整个更新流程状态清晰可控。"
     },
     "windows": {
       "filename": "教师精灵输入法-Windows-Setup-1.16.0.exe",
