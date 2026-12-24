@@ -1,75 +1,75 @@
 {
   "name": "教师精灵输入法",
   "version": "1.16.0",
-  "version_code": 205,
+  "version_code": 206,
   "macos_build": 159,
   "ios_build": 166,
   "harmony_version_code": 132,
   "windows_build": 166,
-  "updated_at": "2026-12-23 19:20:17 +0800",
+  "updated_at": "2026-12-24 13:33:42 +0800",
   "apk": {
     "filename": "教师精灵输入法-1.16.0.apk",
     "asset_name": "teacher-sprite-ime-1.16.0.apk",
-    "bytes": 153194715,
-    "mib": 146.1,
-    "sha256": "557d34f07d417475adeded7e5c4a41f3e04929ca04aaa5633763a876768c4606",
+    "bytes": 153202907,
+    "mib": 146.11,
+    "sha256": "6a0340759c78f731d151de5266099b0aaeb9b4420adfea1f8ad5244b6541fad9",
     "tos_url": "",
     "tos_cdn": true,
     "github_url": "https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghfast": "https://ghfast.top/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghproxy": "https://gh-proxy.com/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
-    "release_title": "恢复拼音单击编辑与底缘 3dp 穿透、修复组词上滑大写误上屏",
-    "release_notes": "• 优化顶部拼音栏点击与防误触平衡：拼音行高度适度回弹并保持顶栏总高零跳动，恢复单击拼音文字直接进入编辑（同步补齐相关光标编辑条能力），仅保留底缘 3 像素缝隙与文字外空白区穿透至候选栏。\n• 修复中文 26 键组词过程中上滑字母或长按大写误将首候选上屏的问题：组词态下字母上滑与 Shift 滑选统一输出大写并追加到拼音串，空闲态保持有副符号键上滑出符号、无副符号键上滑出大写。",
+    "release_title": "修复新东方账号登录后个人热词与词库跨进程云同步失败，新增同步状态与手动同步入口",
+    "release_notes": "• 解决设置页与键盘服务跨进程隔离导致的登录态、个人词库与同步偏好互不可见问题，切号与退出登录自动清理旧同步状态并即时通知键盘重载。\n• 升级跨端个人热词与短码宽容解析及跨进程文件锁保护，修复首次同步指纹不一致与同步中断，打开输入框时按文件变更自动加载最新个人热词。\n• 设置页新增个人词库同步状态摘要与「立即同步个人词库」按钮，同步放行认证中继合法非教师员工身份校验。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-00.bin",
         "bytes": 15728640,
-        "sha256": "722c6c6f4af8e60622c876fe6335f55c0137715f81765305feff3fe6f1e34375"
+        "sha256": "4d11670285d79e0f91c9ec7a0dfdc0bc69ed6670df6f96e2a729f9afdce56954"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-01.bin",
         "bytes": 15728640,
         "sha256": "ddfdb1e02031c59e00d4a14f2cdfeb3a48e5ce3070d88b14a9a1087c50ad6be3"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-02.bin",
         "bytes": 15728640,
         "sha256": "7059ea40f11c95113480e041871ce3542075697b838d5b2b6f5e121bdabd3e72"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-03.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-03.bin",
         "bytes": 15728640,
         "sha256": "5884bb3f6416ee1b0897cbcfda1cefed39901cf296ebfc93afd8b14e85480040"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-04.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-04.bin",
         "bytes": 15728640,
         "sha256": "9102b4950c223846934ae48b3b932697493d64263be0dfeeadd1d8ac2de6106a"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-05.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-05.bin",
         "bytes": 15728640,
         "sha256": "b67ac5d66eb2fb2733ca0533d38679f0931c7c65bf94bfd2114d8a75ba9fde76"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-06.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-06.bin",
         "bytes": 15728640,
         "sha256": "0d11f4eacbae1248777c1d852a0b6073412b608bf05b21caf570e0ed19f3b4e7"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-07.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-07.bin",
         "bytes": 15728640,
-        "sha256": "2a3650556e8afe5d9c97cac90298fc9a812e6c9c99e9f420e537c0478bf37530"
+        "sha256": "da4de4a4263758448507a93e02fb340490b27c338320abcf0c7bc0d6c93ceb57"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-08.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-08.bin",
         "bytes": 15728640,
-        "sha256": "c4c1b8f990ca97dc14eb6f1918648c219275db6d41cba62d524e46300a704d1d"
+        "sha256": "dc69c2d25680da747f078a29b05e817f77d74cd3b64de78e62ee9fcbf96a9610"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b205/part-09.bin",
-        "bytes": 11636955,
-        "sha256": "8216cbf7a69e0c78aedc2099224ae33cb313b7dd3fa23a698d845bcc3036189b"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b206/part-09.bin",
+        "bytes": 11645147,
+        "sha256": "06438407ed53d621740ca8fff4d6719332c41d5aa5fa857def9bd0dab22d45e0"
       }
     ]
   },
