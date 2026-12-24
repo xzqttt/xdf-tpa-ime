@@ -563,7 +563,9 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 </div></div></section><section class="wrap block" aria-labelledby="changes">
  <div class="section-title"><span class="pill" id="changelog-ver-pill">v1.16.0</span><span id="date-pill">2026-12-24</span></div>
  <h2 id="changes">更新记录</h2><div class="log-list">
-        <div class="log-item"><strong>全端对齐个人词库云同步、登出状态清理与大词库同步稳定性。</strong>修复云同步中继与跨进程隔离导致的个人词库同步失败；五端在退出登录或切换账号时自动清理旧同步状态，补齐员工身份校验回退、个人热词时间戳与大词库同步超时/上限，多端双向增量同步更稳定。</div>
+        <div class="log-item"><strong>五端词库防污染治理、PC 统一设置中心与扫码自动连接局域网同步。</strong>上线个人词库与表达防污染保护，单次错输不再抢占高频首选词，并支持历史异常词条自动收敛与 6 槽位回滚；二维码登录协议内置局域网剪贴板配对信息，手机扫码完成实时校验后自动连接电脑端剪贴板同步；macOS 整合为统一桌面设置中心窗口，Windows 消除切换闪烁与卡顿并补齐同步进度展示与清晰下载引导。</div>
+        <div class="log-item"><strong>Android 运行内存深度瘦身与简全拼混输体验升级（v1.16.0 · Android B207）。</strong>优化输入法进程内存占用与按需加载回收机制，降低常驻与连续打字内存开销；升级 26 键与九键简全拼混输整句解码能力并加强相邻键错输防劫持与句内中英混输排序稳定性。</div>
+        <div class="log-item"><strong>全端对齐个人词库云同步、登出状态清理与大词库同步稳定性（v1.16.0 · Android B206 / iOS B167 / macOS B160 / Windows B167 / 鸿蒙 B133）。</strong>修复云同步中继与跨进程隔离导致的个人词库同步失败；五端在退出登录或切换账号时自动清理旧同步状态，补齐员工身份校验回退、个人热词时间戳与大词库同步超时/上限，多端双向增量同步更稳定。</div>
         <div class="log-item"><strong>移动端拼音单击编辑与组词上滑大写修复、PC 英文模式 Tab/空格选词升级（v1.16.0 · Android B205 / iOS B166 / macOS B159 / Windows B166 / 鸿蒙 B132）。</strong>移动端恢复单击拼音文字直接进入编辑，保留底缘 3 像素缝隙与文字外空白区穿透至候选栏且顶栏高度零跳动，并修复中文 26 键组词中上滑字母或滑选大写误提交首候选词的问题；PC 端（macOS / Windows）英文模式支持在拼写单词时按 Tab / Shift+Tab 循环切换候选（含跨页与首尾回绕）并以空格原位上屏选中词，未按 Tab 时空格仍保持直出不劫持，终端与下一词联想态继续透传 Tab。</div>
         <div class="log-item"><strong>五端长句连打平滑加速、句内中英混输响应优化与后台精排即时抢占（v1.16.0 · Android B204 / iOS B165 / macOS B158 / Windows B165 / 鸿蒙 B131）。</strong>消除长短句连续盲打跨过第 16 键时的单键顿挫尖峰，隔离长句与句内中英混输子查询状态缓存，优化移动端九宫格长句与首字母半混输检索开销，并在高速连续输入时即时取消陈旧后台精排任务，全程保持跟手流畅与候选零偏差。</div>
         <div class="log-item"><strong>话术资料智能归类、交接卡多时间填卡与语境轻推防误触升级（v1.16.0 · Android B203 / iOS B164 / macOS B157 / Windows B164 / 鸿蒙 B130）。</strong>升级话术、教学资料与剪贴板的离线自动归类体验；调课与试听交接卡支持区分原课次与目标时段并识别中文数字时刻，单时间请假不误填；语境轻推更精准地区分真实家校诉求与日常寒暄/办公文件，减少误弹打扰并保持假设性咨询不误报风险。</div>
