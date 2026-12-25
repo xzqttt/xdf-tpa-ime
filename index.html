@@ -563,6 +563,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 </div></div></section><section class="wrap block" aria-labelledby="changes">
  <div class="section-title"><span class="pill" id="changelog-ver-pill">v1.16.0</span><span id="date-pill">2026-12-25</span></div>
  <h2 id="changes">更新记录</h2><div class="log-list">
+        <div class="log-item"><strong>macOS 按键与选词热路径优化、多宿主兼容性修复与性能门禁上线（v1.16.0 · macOS B164）。</strong>新增前台窗口标题 250ms 缓存、串行后置学习队列与非阻塞词库重载/异步落盘，消除击键与空格选词上屏的主线程阻塞；复用共享引擎句柄、跳过纯中文冗余脱敏与隐藏态光标查询并消除候选面板每帧配置读取；修复跨应用英文态泄漏、补齐非空词英文直出外部点击收起与 Qt/Swing 光标锚点归一化，并上线 16 组 MacPerfGate 性能红线门禁。</div>
         <div class="log-item"><strong>全天连续使用流畅度深度修复与主线程零阻塞优化（v1.16.0 · Android B210 / iOS B170 / macOS B163 / 鸿蒙 B135）。</strong>共享核心升级三层写时复制词库快照、干净缓存零落盘与锁外流式存盘，全天打字持续跟手；Android 修复隐藏键盘误清热页与主线程同步落盘/学习卡顿，iOS 改用非阻塞作战卡/校区触发与异步词库核查，macOS 与鸿蒙同步最新共享核心优化。</div>
         <div class="log-item"><strong>移动端高刷与低端机流畅度深度优化、Android 更新首开加速（v1.16.0 · Android B209 / iOS B169 / macOS B162）。</strong>优化 Android 与 iOS 呼吸、骨架与声浪动效帧率以降低高刷屏主线程功耗，移除 Android 打字热路径阻塞读写并升级为同窗浮层，新增触摸预热与空闲期上下文预热；Android 端内自更新随包携带编译配置减少升级后首次打字卡顿，并同步修复 Apple 端含表情文本下的手机号隐私守卫定位一致性。</div>
         <div class="log-item"><strong>五端词库防污染治理、PC 统一设置中心与扫码自动连接局域网同步（v1.16.0 · Android B208 / iOS B168 / macOS B161 / Windows B168 / 鸿蒙 B134）。</strong>上线个人词库与表达防污染保护，单次错输不再抢占高频首选词，并支持历史异常词条自动收敛与 6 槽位回滚；二维码登录协议内置局域网剪贴板配对信息，手机扫码完成实时校验后自动连接电脑端剪贴板同步；macOS 整合为统一桌面设置中心窗口，Windows 消除切换闪烁与卡顿并补齐同步进度展示与清晰下载引导。</div>

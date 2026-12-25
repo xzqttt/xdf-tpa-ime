@@ -2,11 +2,11 @@
   "name": "教师精灵输入法",
   "version": "1.16.0",
   "version_code": 210,
-  "macos_build": 163,
+  "macos_build": 164,
   "ios_build": 170,
   "harmony_version_code": 135,
   "windows_build": 168,
-  "updated_at": "2026-12-25 20:33:10 +0800",
+  "updated_at": "2026-12-25 23:49:15 +0800",
   "apk": {
     "filename": "教师精灵输入法-1.16.0.apk",
     "asset_name": "teacher-sprite-ime-1.16.0.apk",
@@ -79,57 +79,57 @@
   "platforms": {
     "macos": {
       "filename": "教师精灵输入法-macOS-1.16.0.pkg",
-      "bytes": 122488774,
-      "mib": 116.81,
-      "sha256": "7168989936cb238dcaf73de28612409470ba5a69fa0bad0dc0ba786639d94799",
+      "bytes": 122494126,
+      "mib": 116.82,
+      "sha256": "ba47301dc7963ec8ca2a6d77ae3428b4303871958b91b951f20181298146424b",
       "chunks": [
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-00.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-00.bin",
           "bytes": 15728640,
-          "sha256": "1543967ee10587903b7ec6a0fb91b79b7e47f69664fc9e35a2c70fc1c3be78de"
+          "sha256": "6c9c033b9485027ae1cfa5d84af8d00a8cc4833443c89882f9c9ecd8f7dd9a18"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-01.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-01.bin",
           "bytes": 15728640,
-          "sha256": "0840d75e57a71bfd881e5323243be817576b5b3b27f640e0717e6a7ed38dd81f"
+          "sha256": "db2453d09a4d3dbf8050f61e858e4c212706eb34d3787f339a9a4449d3033cf0"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-02.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-02.bin",
           "bytes": 15728640,
-          "sha256": "eecf98aa637824ddbd15d38fae683633f1903d12fb44811f694d79f2481dfa9e"
+          "sha256": "96ea5fcb6b47a906eb9fd970109bb29ad307a4939aba263c305537e2cf02f28e"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-03.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-03.bin",
           "bytes": 15728640,
-          "sha256": "8ed77caba9c46ceea31b36af838a6783f88887bf7a5bae59c7188eb45f2f5fbb"
+          "sha256": "eef23f67e0313fbde99b3117aad8b33064b0adfca107a5c4883a32624ba06b72"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-04.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-04.bin",
           "bytes": 15728640,
-          "sha256": "38b269826ab22d2e923b05d186e47fdd89b862d5d41bde3e620ed2d2d46ed806"
+          "sha256": "6a0f0ecdcf7e984ef7ac1f2fb680a2b3c29635d973a4953c33416246526c0585"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-05.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-05.bin",
           "bytes": 15728640,
-          "sha256": "c80878875981afbd17b24a5ed9bdff6896b7a0997934ac72546249d172feb3dc"
+          "sha256": "408a1925bf9a1880169f89087204e4e85295fb61c848497e223f9a23fbef126c"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-06.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-06.bin",
           "bytes": 15728640,
-          "sha256": "a1b29d5d20dcdc0203f9d841518c11db348f43d3f723851b94396ba11cb1a43f"
+          "sha256": "91b3e91da18e1133b98fa4596d7bb5a0bffaef9098bb1b7ec68932b98221fcd8"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b210/macos-71689899-part-07.bin",
-          "bytes": 12388294,
-          "sha256": "ddfbddfc2e8f0f595e859e10a1386c4ee42ee65fe4c3dd11c26960e50fdc6f4f"
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/p-macos-m164-w168/macos-ba47301d-part-07.bin",
+          "bytes": 12393646,
+          "sha256": "80f53340d35f787dc1f37c2c1a7ae796cfd5e73825119af1a4c0ddbe504eb92b"
         }
       ],
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-macos-1.16.0-71689899.pkg",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-macos-1.16.0-ba47301d.pkg",
       "version": "1.16.0",
-      "build": 163,
-      "build_code": 163,
-      "release_title": "同步共享核心全天流畅度优化与热词资源格式",
-      "release_notes": "• 核心词库快照升级为三层写时复制增量更新，减少全天打字后的全表拷贝与锁竞争；个人语义缓存干净状态跳过重复落盘，常规保存改为锁外流式序列化并统一语音热词资源格式。\n• 同步共享核心全天连续打字流畅度优化与最新语音热词资源格式，保持跨端一致体验。"
+      "build": 164,
+      "build_code": 164,
+      "release_title": "优化按键与选词热路径、修复多宿主兼容并补齐性能门禁",
+      "release_notes": "• 新增前台窗口标题 250ms 缓存、串行后置学习队列与非阻塞词库重载/异步落盘，消除击键与空格选词上屏的主线程阻塞；复用共享引擎句柄，跳过纯中文冗余脱敏与隐藏态光标查询，消除候选面板每帧配置读取。\n• 修复跨应用英文态泄漏（未记录普通应用默认中文）、补齐非空词英文直出外部点击收起与 Qt/Swing 光标锚点归一化，并上线 16 组 MacPerfGate 性能红线与 11 项静态防回归契约门禁。"
     },
     "windows": {
       "filename": "教师精灵输入法-Windows-Setup-1.16.0.exe",
