@@ -5,33 +5,31 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>教师精灵输入法 · 官方下载</title>
   <meta name="description" content="教师精灵输入法多端官方下载：支持 Android、鸿蒙、macOS、iOS 与 Windows，支持离线拼音、手滑纠错、开发工具自动切英文与家校沟通。查看实测数据与安装指南。">
-  <meta name="theme-color" id="meta-theme-color" content="#f4f8ff">
+  <meta name="theme-color" id="meta-theme-color" content="#eef1f5">
   <script>
     (function () {
       var saved = null;
       try { saved = localStorage.getItem('tpa_site_theme'); } catch (e) {}
       var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-      var hour = new Date().getHours();
-      var autoDark = sysDark || hour >= 20 || hour < 7;
-      var theme = (saved === 'dark' || saved === 'light') ? saved : (autoDark ? 'dark' : 'light');
+      var theme = (saved === 'dark' || saved === 'light') ? saved : (sysDark ? 'dark' : 'light');
       document.documentElement.setAttribute('data-theme', theme);
       var meta = document.getElementById('meta-theme-color');
-      if (meta) meta.setAttribute('content', theme === 'dark' ? '#101928' : '#f4f8ff');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0d1015' : '#eef1f5');
     })();
   </script>
 <link rel="icon" href="media/logo.webp">
   <style>
 :root {
   color-scheme:light;
-  --ink:#16253e;--soft:#50627c;--muted:#63748c;--accent:#235ed4;--button:#235ed4;
-  --page:#fff;--paper:#f4f8ff;--sky:#dceaff;--line:#d9e3f1;--dim:#e7effe;
-  --key:#fff;--deck:#dce5f1;--edge:#adbfd7;--utility:#c2d1e5;--shadow:49,83,141;
+  --ink:#11161f;--soft:#525c6b;--muted:#566172;--accent:#0b755d;--button:#0d8268;
+  --page:#ffffff;--paper:#eef1f5;--sky:#e3f5f0;--line:#d4dbe4;--dim:#e3f5f0;
+  --key:#ffffff;--deck:#e6ebf2;--edge:#c2cad6;--utility:#d5dce6;--shadow:17,22,31;
 }
 [data-theme=dark] {
   color-scheme:dark;
-  --ink:#f2f6ff;--soft:#c1cee6;--muted:#adbeda;--accent:#8cbaff;--button:#305fd2;
-  --page:#101928;--paper:#142035;--sky:#20365a;--line:#344563;--dim:#253f69;
-  --key:#344762;--deck:#19273c;--edge:#0c1625;--utility:#263953;--shadow:0,9,27;
+  --ink:#f0f3f8;--soft:#94a0b2;--muted:#8390a3;--accent:#2cc89e;--button:#0f8066;
+  --page:#0d1015;--paper:#161b23;--sky:#132e28;--line:#252c38;--dim:#132e28;
+  --key:#202631;--deck:#0d1015;--edge:#05070a;--utility:#13171f;--shadow:0,0,0;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
@@ -77,8 +75,8 @@ h1>span:last-child{color:var(--accent);position:relative;display:inline-block}
 .os-panel{display:none}
 .os-panel.active{display:block}
 .action{display:flex;gap:24px;align-items:center}
-.btn-primary{background:var(--button);color:#fff;font-weight:650;min-height:58px;border-radius:16px;justify-content:center;gap:11px;padding:10px 24px;font-size:17px;box-shadow:0 9px 19px rgba(41,90,187,.16);transition:background .18s,transform .18s}
-.btn-primary:hover{background:#194cb9;transform:translateY(-2px)}
+.btn-primary{background:var(--button);color:#fff;font-weight:650;min-height:58px;border-radius:16px;justify-content:center;gap:11px;padding:10px 24px;font-size:17px;box-shadow:0 9px 19px rgba(13,130,104,.18);transition:background .18s,transform .18s}
+.btn-primary:hover{background:#0a6b55;transform:translateY(-2px)}
 .btn-primary:before{content:"";height:21px;width:21px;flex:none;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3'/%3E%3C/svg%3E") center/contain no-repeat}
 .os-meta{font-size:13px;color:var(--muted);line-height:1.65;margin-top:13px}
 .demo-link{gap:7px;white-space:nowrap;font-size:15px;font-weight:600;min-height:44px}
@@ -104,7 +102,7 @@ h1>span:last-child{color:var(--accent);position:relative;display:inline-block}
 .keys .util{background:var(--utility);flex:1.48}
 .keys .wide{flex:4.2;color:var(--muted)}
 .keys small{font-size:.68em;font-weight:500}
-.keys .enter{background:var(--button);color:#fff;flex:1.75;box-shadow:0 .12em 0 #17449b}
+.keys .enter{background:var(--button);color:#fff;flex:1.75;box-shadow:0 .12em 0 #075442}
 .demo-foot{padding:2em .6em 0 .85em;color:var(--soft);font-size:max(14px,.92em)}
 .example{gap:6px;min-height:44px}
 .example svg{width:17px}
@@ -336,7 +334,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 </div>
 <div class="os-panel" id="panel-harmony">
   <div class="action"><a class="btn-primary" id="harmony-btn" href="https://appgallery.huawei.com/link/invite-test-wap?taskId=0d338a30add5806482da0d964b6b3d80&amp;invitationCode=6dkgwOHLMqx" target="_blank" rel="noopener noreferrer">加入鸿蒙公测</a><button class="demo-link"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
-  <p class="os-meta"><span id="harmony-ver-meta">v1.16.0</span> · HarmonyOS NEXT · 旧系统请选 Android 版</p>
+  <p class="os-meta"><span id="harmony-ver-meta">v1.16.0</span> · HarmonyOS NEXT · 邀请码 <code id="harmony-invite-code" style="user-select:all;padding:1px 6px;border-radius:6px;background:var(--dim);color:var(--accent)">6dkgwOHLMqx</code> · <button type="button" id="copy-harmony-code" style="color:var(--accent);font-weight:600">复制邀请码</button> · 旧系统请选 Android 版</p>
 </div>
 <div class="os-panel" id="panel-windows">
   <div class="action"><button class="btn-primary" id="windows-btn">极速下载 Windows 版</button><button class="demo-link" aria-label="看电脑实录（macOS 录制）"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>看实录</button></div>
@@ -358,9 +356,9 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
   <div class="stage" aria-label="键盘示例">
    <svg class="flight" aria-hidden="true" viewBox="0 0 280 155">
 <path d="M-70 114C-11 14 98 12 96 52C94 91 25 66 62 33C94 5 137 53 191 35" stroke="currentColor" stroke-width="2" stroke-dasharray="6 9" opacity=".64"/>
-<path d="M163 27L272 0 226 85 209 50Z" fill="#6697fa"/>
-<path d="M163 27L272 0 199 43Z" fill="#8fb7ff"/><path d="M199 43L272 0 209 50 197 72Z" fill="#214caa"/>
-<path d="M209 50L272 0 226 85Z" fill="#336ee2"/><path d="M197 72L209 50 215 62Z" fill="#173b8e"/>
+<path d="M163 27L272 0 226 85 209 50Z" fill="#2cc89e"/>
+<path d="M163 27L272 0 199 43Z" fill="#5be0ba"/><path d="M199 43L272 0 209 50 197 72Z" fill="#0a6b55"/>
+<path d="M209 50L272 0 226 85Z" fill="#0d8268"/><path d="M197 72L209 50 215 62Z" fill="#064e3e"/>
 <path d="M112 95l3 10 10 3-10 3-3 10-3-10-10-3 10-3zM150 77l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/>
 </svg>
    <div class="sheet">
@@ -372,7 +370,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
      <div class="keys"><span>q</span><span>w</span><span>e</span><span>r</span><span>t</span><span>y</span><span>u</span><span>i</span><span>o</span><span>p</span></div>
 <div class="keys"><span>a</span><span>s</span><span>d</span><span>f</span><span>g</span><span>h</span><span>j</span><span>k</span><span>l</span></div>
 <div class="keys"><span class="util"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M3 13l9-10 9 10h-5v8H8v-8Z"/></svg></span><span>z</span><span>x</span><span>c</span><span>v</span><span>b</span><span>n</span><span>m</span><span class="util"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M2 12l6-8h14v16H8ZM11 9l6 6m0-6-6 6"/></svg></span></div>
-<div class="keys"><span class="util"><small>符号</small></span><span class="util"><small>123</small></span><span>，</span><span class="wide"><small>教师精灵输入法</small></span><span>。</span><span class="util"><small>中/英</small></span><span class="enter"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M21 6v9H4m5-6-6 6 6 6"/></svg></span></div>
+<div class="keys"><span class="util"><small>符号</small></span><span class="util"><small>123</small></span><span>，</span><span class="wide"><small>空格</small></span><span>。</span><span class="util"><small>中/英</small></span><span class="enter"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M21 6v9H4m5-6-6 6 6 6"/></svg></span></div>
     </div>
    </div>
    <div class="demo-foot">
@@ -415,7 +413,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 <tr><td>合计 4,000</td><td>85.3%</td><td title="3705 / 4000">92.62%</td><td>94.1%</td></tr>
 </tbody></table></details></div>
 <div class="results" hidden>
- <div class="scores"><div><strong>47.8%</strong><span>日常对话首选</span><small>689 / 1,440 句</small></div><div><strong>38.5%</strong><span>打错后首选</span><small>185 / 480 句</small></div><div><strong>69.2%</strong><span>家校沟通首选</span><small>1,384 / 2,000 句</small></div><div><strong>2.70 ms</strong><span>输入与布局 P95</span><small>26 键 · 同机实测</small></div></div>
+ <div class="scores"><div><strong>47.8%</strong><span>日常对话首选</span><small>689 / 1,440 句</small></div><div><strong>38.5%</strong><span>打错后首选</span><small>185 / 480 句</small></div><div><strong>69.2%</strong><span>家校沟通首选</span><small>1,384 / 2,000 句</small></div><div><strong>2.70 ms</strong><span>输入与布局 P95</span><small>九键 · 同机实测</small></div></div>
  <div class="proof-body"><div><h3>日常对话 · 同题首选对比</h3><table><thead><tr><th scope="col">输入</th><th scope="col">教师精灵</th><th scope="col">豆包联网</th><th scope="col">相差</th></tr></thead>
 <tbody><tr><td>正常 960</td><td>52.5%</td><td>51.6%</td><td>+9 句</td></tr>
 <tr><td>手滑 480</td><td>38.5%</td><td>12.7%</td><td>+124 句</td></tr>
@@ -547,7 +545,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
 <section class="wrap block features stills"><div>
  <div class="section-title">更多功能 · 界面示意</div><h2>常用工具就在键盘里</h2><button class="choice" data-src="media/shot-typing-26.webp" aria-pressed="true"><strong>聊天时，整句连着打<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>全键或九键都能用离线拼音。想把 nihao 原样发出去？手机上拼音还在候选栏时，按回车箭头就能输入字母。</span></button>
 <button class="choice" data-src="media/shot-phrases.webp" aria-pressed="false"><strong>常发的通知，点一下就能用<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>把开会地址、课程提醒和作业要求存进常用语。下次选中插入，改好时间再发。</span></button>
-<button class="choice" data-src="media/shot-sprite-ready.webp" aria-pressed="false"><strong>家长问起学习进度，先看回复建议<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>借助教师精灵起草回复。确认学生情况、补上具体细节，再由你决定发什么。</span></button>
+<button class="choice" data-src="media/lesson.webp" aria-pressed="false"><strong>敲下 / 快捷指令，直达常用话术与资料<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>键盘上方一体展开轻量指令区，按拼音实时检索话术、课表与校区地址，不遮挡聊天内容。</span></button>
 <button class="choice" data-src="media/shot-workbench.webp" aria-pressed="false"><strong>从键盘打开工作台<svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M6 12h12m-5-5 5 5-5 5"/></svg></strong><span>写消息时打开工作台，查找常用工具，再回到当前输入框继续写。</span></button>
 </div><div class="gallery"><button class="shot-card" aria-label="放大截图"><img id="shot" src="media/shot-typing-26.webp" alt="整句输入" loading="lazy"></button><small>手机界面示例 · 点击图片放大</small></div></section><section class="guide" id="install"><div class="wrap block features"><div>
  <div class="section-title">安装指南</div><h2>三步启用输入法</h2><div class="os-tabs" role="group" aria-label="选择设备系统"><button class="os-tab" data-os="android" aria-pressed="false"><svg aria-hidden="true" class="" viewBox="0 0 24 24"><path d="M4 8h16v9a2 2 0 0 1-2 2h-1v3h-2v-3H9v3H7v-3H6a2 2 0 0 1-2-2ZM4 7a8 6 0 0 1 3-4L5 0h1.5l2 2.5a9 9 0 0 1 7 0l2-2.5H19l-2 3a8 6 0 0 1 3 4ZM8 4v1.5h1.5V4Zm7 0v1.5h1.5V4ZM1 9h2v8H1zm20 0h2v8h-2z"/></svg>Android</button>
@@ -684,6 +682,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
   <a href="?os=android#download"><img src="media/install-android.png" alt="Android 安装二维码"><strong>Android 安卓</strong><span>扫码后点「极速下载 Android 版」</span></a>
   <a href="https://testflight.apple.com/join/kjApRMhK" target="_blank" rel="noopener noreferrer"><img src="media/install-ios.png" alt="iOS 安装二维码"><strong>iPhone / iPad</strong><span>扫码后通过 TestFlight 安装</span></a>
  </div>
+ <p class="os-meta" style="text-align:center;margin-top:16px">HarmonyOS NEXT 用户请打开 <a href="https://appgallery.huawei.com/link/invite-test-wap?taskId=0d338a30add5806482da0d964b6b3d80&amp;invitationCode=6dkgwOHLMqx" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:600">华为应用市场公测通道 ↗</a>（邀请码：<code>6dkgwOHLMqx</code>）</p>
 </dialog>
   <script>
     (function () {
@@ -962,7 +961,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
       const copy = [
         fields.map(id => byId(id).textContent),
         ['终端敲英文', '聊天打中文', '识别常用开发工具，写命令时保留小写。', '中英混输 60 句 · ', '首选命中 57 句'],
-        ['常发的通知', '少打几遍', '排课提醒存进常用语，改好时间再发。', '26 键家校 2,000 条 · ', '首选命中 1,635 条']
+        ['常发的通知', '少打几遍', '排课提醒存进常用语，改好时间再发。', '26 键家校 2,000 条 · ', '首选命中 1,648 条']
       ];
       const url = new URL(location.href);
       const initial = Math.max(0, scenes.indexOf(url.searchParams.get('scene')));
@@ -1006,7 +1005,7 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
         const last = document.querySelector('.keys:last-child').children;
         last[2].textContent = i === 1 ? ',' : '，';
         last[4].textContent = i === 1 ? '.' : '。';
-        all('.keys small')[2].textContent = i === 1 ? 'Space' : '教师精灵输入法';
+        all('.keys small')[2].textContent = i === 1 ? 'Space' : '空格';
       });
       document.querySelector('.intro a').onclick = () => {
         if (current === 1) byId('mixed').open = true;
@@ -1072,30 +1071,39 @@ dialog video{display:block;width:100%;max-height:58dvh;background:#0c111d;border
       const metaTheme = document.getElementById('meta-theme-color');
       const themeToggle = document.getElementById('theme-toggle');
       const themeIcon = document.getElementById('theme-icon');
-      const themeLabel = document.getElementById('theme-label');
       const mqlDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
       const SUN_SVG = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>';
       const MOON_SVG = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      const copyHarmonyBtn = document.getElementById('copy-harmony-code');
+      if (copyHarmonyBtn) {
+        copyHarmonyBtn.addEventListener('click', () => {
+          const code = '6dkgwOHLMqx';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(() => { copyHarmonyBtn.textContent = '已复制'; }).catch(() => { copyHarmonyBtn.textContent = code; });
+          } else {
+            copyHarmonyBtn.textContent = code;
+          }
+          setTimeout(() => { copyHarmonyBtn.textContent = '复制邀请码'; }, 2200);
+        });
+      }
 
       function getSavedTheme() {
         try { return localStorage.getItem('tpa_site_theme'); } catch (e) { return null; }
       }
       function resolveAutoTheme() {
-        const hour = new Date().getHours();
-        return (mqlDark && mqlDark.matches) || hour >= 20 || hour < 7 ? 'dark' : 'light';
+        return (mqlDark && mqlDark.matches) ? 'dark' : 'light';
       }
       function applySiteTheme(theme, persist) {
         rootEl.setAttribute('data-theme', theme);
-        if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#101928' : '#f4f8ff');
+        if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#0d1015' : '#eef1f5');
         if (persist) {
           try { localStorage.setItem('tpa_site_theme', theme); } catch (e) {}
         }
         const isDark = theme === 'dark';
         if (themeIcon) themeIcon.innerHTML = isDark ? SUN_SVG : MOON_SVG;
-        if (themeLabel) themeLabel.textContent = isDark ? '浅色' : '深色';
         if (themeToggle) {
           themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
-          themeToggle.setAttribute('title', isDark ? '当前深色护眼模式，点击切换浅色' : '当前浅色模式，点击切换深色');
+          themeToggle.setAttribute('title', isDark ? '当前深色模式，点击切换浅色' : '当前浅色模式，点击切换深色');
         }
       }
       applySiteTheme(rootEl.getAttribute('data-theme') || resolveAutoTheme(), false);
