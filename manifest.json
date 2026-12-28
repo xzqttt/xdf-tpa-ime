@@ -1,80 +1,80 @@
 {
   "name": "教师精灵输入法",
   "version": "1.16.0",
-  "version_code": 215,
+  "version_code": 216,
   "macos_build": 167,
-  "ios_build": 175,
+  "ios_build": 176,
   "harmony_version_code": 140,
   "windows_build": 170,
-  "updated_at": "2026-12-28 02:18:42 +0800",
+  "updated_at": "2026-12-28 20:23:21 +0800",
   "apk": {
     "filename": "教师精灵输入法-1.16.0.apk",
     "asset_name": "teacher-sprite-ime-1.16.0.apk",
     "bytes": 153461102,
     "mib": 146.35,
-    "sha256": "e898226888aa6432d4993efb2fb666ee4f6f5fc47ae6dabc46d9fa9ae7b45710",
+    "sha256": "01cf283e8381c537b9f5f2a9aa69a9ae752abc9b3e3237d2736e1b711d502e6d",
     "tos_url": "",
     "tos_cdn": true,
     "github_url": "https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghfast": "https://ghfast.top/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghproxy": "https://gh-proxy.com/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
-    "release_title": "口述整理模型 DFM2 升级与共享语音引擎内存回收优化",
-    "release_notes": "• 升级五端共享 DFM2 口述整理模型，基于真实教学口述语料热启动重训，显著提升高置信标点恢复与口癖填充词清理准确率，保持零半角标点泄漏与毫秒级推理速度。\n• 共享离线语音引擎（Zipformer / SenseVoice）底层推理缓冲区升级为匿名 mmap 映射与按需回收，消除连续口述后的内存碎片与常驻滞留。",
+    "release_title": "符号键盘分类点选与底行高度修复、顶栏返回键盘动态切换",
+    "release_notes": "• 修复符号键盘顶部分类条点击被邻近键帽劫持的问题，并将分类页符号滚动区与底栏校准为 3:1 高度比例，恢复正常底行键高与多行符号展示。\n• 优化语音、剪贴板、常用语、符号等非输入面板顶栏右侧「✕ 返回键盘」胶囊动态显隐切换，切回打字态自动恢复原业务入口。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-00.bin",
         "bytes": 15728640,
-        "sha256": "2efc0b6c4ce10f3128aeee30012fe97aa8faba08a2338e818f8eabd9a62c8e00"
+        "sha256": "a47d4b471d6df9d4cff4e6b153b074a443cdd38373e9c2858ce4d30d0811064d"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-01.bin",
         "bytes": 15728640,
         "sha256": "fb152dd3efeb83be654f9bbaa3909806ffe986031bfed95dc09d4b2e4dd315e8"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-02.bin",
         "bytes": 15728640,
         "sha256": "61d6725b686f5ff7d04f5f6ad9fb56472a359c5c0eab13c4f672b0403e36c495"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-03.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-03.bin",
         "bytes": 15728640,
         "sha256": "f04fae54acadb9545214001857c8d09d01b2878c23e53a2b4f1010d6e032e436"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-04.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-04.bin",
         "bytes": 15728640,
         "sha256": "b50e3dff59c1c9c112fc5920761a39fb388ae0dfe9880b5cefecd9605a79db34"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-05.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-05.bin",
         "bytes": 15728640,
         "sha256": "f51954b45970abe50f650ac14905009ff1d3a30a77df206e321f70dbbafe930a"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-06.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-06.bin",
         "bytes": 15728640,
         "sha256": "4e6ad34c1b541e7859bc5806cb918e23958f0cec2a544925b98427952bafdcc6"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-07.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-07.bin",
         "bytes": 15728640,
-        "sha256": "e1a500524188a3924c68102d2e3c29d62b20e70853e369ae0a488fc9c1631078"
+        "sha256": "4b3a18dafc696662d2687059dea8ec09a57842cb66463bc0890073010e963814"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-08.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-08.bin",
         "bytes": 15728640,
-        "sha256": "7c011a28ffaa2d21ddbb48016a7a0b740f5a717e4e5e46378f6ad61b9a7b0c36"
+        "sha256": "048fc247aabac01ae937d02599487fddea30992a30e6f2fe1a57884c58b650e4"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/part-09.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/part-09.bin",
         "bytes": 11903342,
-        "sha256": "4c19add1d82da3b2ca080d55640b2b8a445dff3801fd93884712b54d488d8bde"
+        "sha256": "66048702d7aade61c8aad9142eda82ae823aab864064bd10c92c83eeec9f34a1"
       }
     ],
-    "dm_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b215/teacher-sprite-ime-1.16.0.dm",
+    "dm_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b216/teacher-sprite-ime-1.16.0.dm",
     "dm_bytes": 821,
-    "dm_sha256": "60a8cef0664fc4c90041a6d339e3dea89d172fbe7616942efe7b643749dbe10f"
+    "dm_sha256": "2b9159459eee524ffc2e7d27db8ab9ae72df148f87493722970f5f1972f211d3"
   },
   "platforms": {
     "macos": {
