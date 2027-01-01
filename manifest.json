@@ -1,190 +1,190 @@
 {
   "name": "教师精灵输入法",
   "version": "1.16.0",
-  "version_code": 229,
-  "macos_build": 178,
-  "ios_build": 189,
-  "harmony_version_code": 153,
-  "windows_build": 181,
-  "updated_at": "2027-01-01 12:45:47 +0800",
+  "version_code": 230,
+  "macos_build": 179,
+  "ios_build": 190,
+  "harmony_version_code": 154,
+  "windows_build": 182,
+  "updated_at": "2027-01-01 20:49:43 +0800",
   "apk": {
     "filename": "教师精灵输入法-1.16.0.apk",
     "asset_name": "teacher-sprite-ime-1.16.0.apk",
-    "bytes": 154046830,
+    "bytes": 154050926,
     "mib": 146.91,
-    "sha256": "921645b8cce86553a3d17c9ba6bb3c8c5abf5c529606eafd734346fe581b5dd0",
-    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-android-1.16.0-921645b8.apk",
+    "sha256": "76b2fe944fbd0e2d9dc9c0d0a74b7899223542621efb7ccf0d1a8365a56fe936",
+    "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-android-1.16.0-76b2fe94.apk",
     "tos_cdn": true,
     "github_url": "https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghfast": "https://ghfast.top/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
     "mirror_ghproxy": "https://gh-proxy.com/https://github.com/xzqttt/xdf-tpa-ime/releases/download/v1.16.0/teacher-sprite-ime-1.16.0.apk",
-    "release_title": "九键短词尾补上线、26键成语尾补扩展与高频词防覆盖升级",
-    "release_notes": "• 九键新增短词尾补图搜索（如 54684→今天、33424→非常、7447826744→十全十美、9347436→为什么），常用词与四字成语打一半即可直出首选，同时严守精确词、错键与长首字母缩略词防劫持护栏。\n• 26 键短词尾补扩展覆盖 6 字母 3 音节四字成语（如 bukesi→不可思议）与超高频 3 字词（如 weishen→为什么），并补齐模糊音首部与碎片边界（如 zenmeb→怎么办）校验。\n• 升级个人词库碰撞防覆盖机制：未确认的低频误点碰撞词不再反压高置信短词尾补首选，同时完整保留 3 次确认的用户习惯与单次新词人名记忆。",
+    "release_title": "26键与九键短词尾补更准更快、常用教学词直出升级",
+    "release_notes": "• 全面升级 26 键短词尾补候选排序，常用词打前半段即可更稳定直出首选（如 qingku→情况、dehu→的话、rugu→如果、shouda→收到、bush→不是），同时严守日常完整词与英文输入不被误抢。\n• 升级九键短词尾补首屏保护与候选排序，高频词（如 老师、还是、就是、需要、一下/一些、情况、学生）可更稳地直达首选与前三位，减少翻页选词。\n• 补强高频教学与家校沟通实词（如 出勤、课表、给您、辛苦您、您看、线上、线下、冲刺课、寒假课、必考题），日常答疑与排课沟通更顺手。",
     "chunks": [
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-00.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-00.bin",
         "bytes": 15728640,
-        "sha256": "2af3e052a775028e25389f910d07b4582a0af17524a4c8e7e6b2c35fa831d9cd"
+        "sha256": "b001929017bf182038554633422e371c540a006944c6276149e7b27042778ae9"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-01.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-01.bin",
         "bytes": 15728640,
-        "sha256": "fb152dd3efeb83be654f9bbaa3909806ffe986031bfed95dc09d4b2e4dd315e8"
+        "sha256": "bd2deb3d6d0dfe495abeea66bb3d44ed363a1cd0b96b2750d6b35e3305828a58"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-02.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-02.bin",
         "bytes": 15728640,
-        "sha256": "61d6725b686f5ff7d04f5f6ad9fb56472a359c5c0eab13c4f672b0403e36c495"
+        "sha256": "3a27589b5fc02ed23582e04634f97b453e54438591a17fdbce5ba32ea2e579b1"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-03.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-03.bin",
         "bytes": 15728640,
-        "sha256": "f04fae54acadb9545214001857c8d09d01b2878c23e53a2b4f1010d6e032e436"
+        "sha256": "9f5b58e31dbaf0c9dbcffb2aef5857129cbed8d4648078720a7d4e3bc1ff95a2"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-04.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-04.bin",
         "bytes": 15728640,
-        "sha256": "b50e3dff59c1c9c112fc5920761a39fb388ae0dfe9880b5cefecd9605a79db34"
+        "sha256": "2e53ef77ec61a9b8fcd3a1b0d12c0cd4737f08f23a308b58783c67e7a4364a89"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-05.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-05.bin",
         "bytes": 15728640,
-        "sha256": "f51954b45970abe50f650ac14905009ff1d3a30a77df206e321f70dbbafe930a"
+        "sha256": "d2edfa19f89de35bf1d4e83a8821b6d11303165b0c16903458e6e89a585a9832"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-06.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-06.bin",
         "bytes": 15728640,
-        "sha256": "4e6ad34c1b541e7859bc5806cb918e23958f0cec2a544925b98427952bafdcc6"
+        "sha256": "93363e3e0829a5426f6635e8b45489a035ab67b75ef03b983bd53d6ac4869fdf"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-07.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-07.bin",
         "bytes": 15728640,
-        "sha256": "8acab4cd5e7ac746bd6333439d441a896cc1a37f26312049a1ea4f40915dcf25"
+        "sha256": "3f5ede204a76a91fea87c076297b35bff0ab63350eac581056836191231ea0da"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-08.bin",
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-08.bin",
         "bytes": 15728640,
-        "sha256": "aa0ea8c60b752c56204c77957ea399db90dbf3a1a441f63700b7d696700ace18"
+        "sha256": "d97baf46e199209707c9a32fff787aac619299fe73d3a7e0d700e8e2288f1ff3"
       },
       {
-        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/part-09.bin",
-        "bytes": 12489070,
-        "sha256": "4954b7e659a69d7c9aaf9ff427f4e0275b08ae92f0cc40328c36c377558c6a9e"
+        "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/part-09.bin",
+        "bytes": 12493166,
+        "sha256": "d54f213ee6add7a91ff17f9bbf9d744c8177ff442a031a3b144e21fcb9dce64a"
       }
     ],
-    "dm_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/teacher-sprite-ime-1.16.0.dm",
+    "dm_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/teacher-sprite-ime-1.16.0.dm",
     "dm_bytes": 819,
-    "dm_sha256": "ac077a39df117d868f3e296cb4fbfe5e7f51288a7999180ee9a581d389aa9588"
+    "dm_sha256": "720894f7368f27445c00eaf0088f5fc785d8beb5b4ff0b11b0b242331f6c5b8a"
   },
   "platforms": {
     "macos": {
       "filename": "教师精灵输入法-macOS-1.16.0.pkg",
-      "bytes": 123015967,
+      "bytes": 123019214,
       "mib": 117.32,
-      "sha256": "2a56a12e0f6d0a0f2667ab7dfdd036eb2778f71d0a7a2d28b99b30729147d66f",
+      "sha256": "ed7afa44b813962a90310024073e673a1fb3f2110d3eae72ceab2c03912fb7ac",
       "chunks": [
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-00.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-00.bin",
           "bytes": 15728640,
-          "sha256": "f4a8e45524df19dc8aefe6b57de4dfe17c4a61ffe0a0ccb9b39f26145f293500"
+          "sha256": "dd1d8df32fd6b2af06e656ad9112b961fc612533fd7ace47a107627f72286a9f"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-01.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-01.bin",
           "bytes": 15728640,
-          "sha256": "379ca56f0f3a6ecfb5013978230fd2e968abc1974c27561a5dbd46a5402e1538"
+          "sha256": "645d5ac71cf35da72713313f635906c8d416e89aa2c7fbc50d7afad7d4d6ed6a"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-02.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-02.bin",
           "bytes": 15728640,
-          "sha256": "cb6056f815cbae0f5cb7b5bb0d6b5eb607bb5c9f170cc23204d751d88093fbfd"
+          "sha256": "ae578726ddbbed221412482adcffe63d85cbb1f66b53f5b2aa3b94d04c14e8ab"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-03.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-03.bin",
           "bytes": 15728640,
-          "sha256": "4a81811339467fd0644093f0fa59940857161ae95bfdde0293e2c8a229486a5d"
+          "sha256": "30e6c1bb5ef0f9d9e95a14a4682667a1a55511b7107bd228eff41413409ca982"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-04.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-04.bin",
           "bytes": 15728640,
-          "sha256": "c987de23a48dc5cfe097d5f5e9784fcc4293363d54b40e8c6ec8c8ce09765e2b"
+          "sha256": "0dd494d077049e3a0e1f1133061f2b15b9bd5bbce8ac56eb7e737ea0979c0424"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-05.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-05.bin",
           "bytes": 15728640,
-          "sha256": "58ab2c7b2c6eb5926746ec6df098c942a4148855bc533f44ff65e6101ff7b133"
+          "sha256": "62e2acccbae9a9a719289c11a34768b8e93623a148dfeedad20da04d82f9ba17"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-06.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-06.bin",
           "bytes": 15728640,
-          "sha256": "adc70609e36380ff9e88c283feef1bd793361725c64889491a03543845d06ce8"
+          "sha256": "1b2454e8e92c6b20cd4b643b9894628b448f6cb92c7ba822cedcd5093b52c7bc"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/macos-2a56a12e-part-07.bin",
-          "bytes": 12915487,
-          "sha256": "2c25d1cbe1f7c0241633672634c6bbe311aafc353c9490c28b9494ea70d9fcc9"
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/macos-ed7afa44-part-07.bin",
+          "bytes": 12918734,
+          "sha256": "73022081c1921251376913862aeb815825ce6b690ccf6deac7a9bdaac6fc9ba1"
         }
       ],
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-macos-1.16.0-2a56a12e.pkg",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-macos-1.16.0-ed7afa44.pkg",
       "version": "1.16.0",
-      "build": 178,
-      "build_code": 178,
-      "release_title": "26键短词尾补扩展与高频词防覆盖升级",
-      "release_notes": "• 26 键短词尾补扩展覆盖 6 字母 3 音节四字成语（如 bukesi→不可思议）与超高频 3 字词（如 weishen→为什么），并补齐模糊音首部与碎片边界（如 zenmeb→怎么办）校验。\n• 升级个人词库碰撞防覆盖机制：未确认的低频误点碰撞词不再反压高置信短词尾补首选，同时完整保留 3 次确认的用户习惯与单次新词人名记忆。"
+      "build": 179,
+      "build_code": 179,
+      "release_title": "26键短词尾补更准更快、常用教学词直出升级",
+      "release_notes": "• 全面升级 26 键短词尾补候选排序，常用词打前半段即可更稳定直出首选（如 qingku→情况、dehu→的话、rugu→如果、shouda→收到、bush→不是），同时严守日常完整词与英文输入不被误抢。\n• 补强高频教学与家校沟通实词（如 出勤、课表、给您、辛苦您、您看、线上、线下、冲刺课、寒假课、必考题），日常答疑与排课沟通更顺手。"
     },
     "windows": {
       "filename": "教师精灵输入法-Windows-Setup-1.16.0.exe",
-      "bytes": 122542256,
-      "mib": 116.87,
-      "sha256": "c33efe41533e6fba78f09ebd0456e5f6762424f4d00a1317bf2e8b4298ef6fbe",
+      "bytes": 122552944,
+      "mib": 116.88,
+      "sha256": "43f00177e35d45fec87bd8410f0db529b17d855fc8ce7c30d39a6393777b1ac4",
       "chunks": [
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-00.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-00.bin",
           "bytes": 15728640,
-          "sha256": "69913fc90c174d5239b71c2d3b4cdefc37224686ee750706113b800dabf3b4b6"
+          "sha256": "00cebed27db4497269479aeb155fa2387742fb307bd702150fc5620bd4907f79"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-01.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-01.bin",
           "bytes": 15728640,
-          "sha256": "791ddbba6af89485623b8333cfde431ceb2e327b34fe5c9cc883c7348b664eec"
+          "sha256": "13d1fcc95bd9612a2700e811e7c28a50e67861d8c31a4b54d5f627a14863afa4"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-02.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-02.bin",
           "bytes": 15728640,
-          "sha256": "68130211d08b07010eea419161807e65f35aef6ce4896521d14a23a30ce83a4c"
+          "sha256": "783ad225fda4c43d8e4ca86642113ac0015b429714e0457d0ed45f2f1c73ff38"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-03.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-03.bin",
           "bytes": 15728640,
-          "sha256": "eaa1611c912fd3527c9f61732a338e2a44ab3e736e4f7be4b3984d6c27a7f7f1"
+          "sha256": "705e8fef5531c93c9ea355673e2fac5c91c319734e00563b6b3f4d5adb745804"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-04.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-04.bin",
           "bytes": 15728640,
-          "sha256": "efb6cf9e76faf95d68521ae839f2b3be88e5bb1413bcba39c2e94a8b219a5abb"
+          "sha256": "705ce888de960a0d180aa7ece1b7647c9602a652da64e00515b9e5440beeaf2c"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-05.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-05.bin",
           "bytes": 15728640,
-          "sha256": "68595285f6bb4fb0c5f975d39fe3360c2593c32257614598783cccc143f957f6"
+          "sha256": "d0b10eed3c6e1a1d2487b460821e889838a01b2e5bcf02bfde6dadfccb8bc53b"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-06.bin",
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-06.bin",
           "bytes": 15728640,
-          "sha256": "56acc91b783809450aae3702ffa0aa2eeac141f19f3598f972ad4b1cb155e141"
+          "sha256": "f3c1d04a8f5c04b00e6008ea35a394213eb3a0c2c30622fdd16b787564c620dc"
         },
         {
-          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b229/windows-c33efe41-part-07.bin",
-          "bytes": 12441776,
-          "sha256": "5dae001b4ee842ec116984d81eeedac447cdb1f582d1595d72d40bbcb42815e7"
+          "path": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/v1.16.0/b230/windows-43f00177-part-07.bin",
+          "bytes": 12452464,
+          "sha256": "5e89fd800e4d44aba5fe9523be12f90502e968809afea34c1660e8a948d223bb"
         }
       ],
-      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-windows-1.16.0-c33efe41.exe",
+      "tos_url": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/xdf-tpa-ime/releases/teacher-sprite-ime-windows-1.16.0-43f00177.exe",
       "version": "1.16.0",
-      "build": 181,
-      "build_code": 181,
-      "windows_build": 181,
-      "release_title": "26键短词尾补扩展与高频词防覆盖升级",
-      "release_notes": "• 26 键短词尾补扩展覆盖 6 字母 3 音节四字成语（如 bukesi→不可思议）与超高频 3 字词（如 weishen→为什么），并补齐模糊音首部与碎片边界（如 zenmeb→怎么办）校验。\n• 升级个人词库碰撞防覆盖机制：未确认的低频误点碰撞词不再反压高置信短词尾补首选，同时完整保留 3 次确认的用户习惯与单次新词人名记忆。"
+      "build": 182,
+      "build_code": 182,
+      "windows_build": 182,
+      "release_title": "26键短词尾补更准更快、常用教学词直出升级",
+      "release_notes": "• 全面升级 26 键短词尾补候选排序，常用词打前半段即可更稳定直出首选（如 qingku→情况、dehu→的话、rugu→如果、shouda→收到、bush→不是），同时严守日常完整词与英文输入不被误抢。\n• 补强高频教学与家校沟通实词（如 出勤、课表、给您、辛苦您、您看、线上、线下、冲刺课、寒假课、必考题），日常答疑与排课沟通更顺手。"
     }
   }
 }
